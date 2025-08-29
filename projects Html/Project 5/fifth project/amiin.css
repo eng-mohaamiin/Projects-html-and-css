@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+  
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+  
+   
+ 
+
+
+}
+.logo h1{
+    font-size: 60px;
+    padding-top: 15px;
+    color: magenta;
+    margin-left: 50px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    padding: 30px;
+    line-height: 110px;
+    text-transform: uppercase;
+    color: black;
+    
+}
+nav ul li a:hover{
+    color: magenta;
+    transition: 3s;
+}
+ 
+.hero{
+    display: flex;
+    margin: auto;
+      background-color: #edf1f4;
+
+} 
+.hero img{
+    margin-right: 30px;
+    margin-top: 100px;
+    margin-left: 20px;
+    width: 640px;
+    border-radius: 10px;
+    margin-bottom: 3%;
+
+}
+.hero h2{
+    margin-top: 200px;
+    padding-left:30%;
+    font-size: 70px;
+    
+}
+ 
+span{
+    color: magenta;
+    font-size: 30px;
+    
+}
+.hero p{
+    margin-top: 100px;
+    padding-left:30%;
+    font-size: 30px;
+    opacity: 0.5;
+    
+    
+}
+button{
+    font-size: 25px;
+    background-color: magenta;
+    margin-top: 100px;
+    margin-left: 40%;
+    margin-bottom: 5%;
+    border: 2px solid magenta;
+    border-radius: 10px;
+    padding: 10px;
+
+    
+    
+}
+button:hover{
+   background-color: magenta;
+   opacity: 0.5;
+   
+
+
+}
+ h3{
+    font-size: 40px;
+    text-align: center;
+    padding-top: 20px;
+    color: magenta;
+
+}
+
+.hospital{
+    background-color: rgb(254, 254, 254);
+    height: 400px;
+    width: 100%;
+    margin-top: 90px;
+    border-top: 1px solid rgb(241, 241, 241);
+    border-bottom: 1px solid rgb(241, 241, 241);
+}
+
+.boxes{
+    
+    height: 390px ;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    
+}
+.box img{
+    width: 400px;
+    height: 330px;
+    border-radius: 10px;
+    padding-left: 10px;
+    padding-right: 20px;
+    
+}
+
+.box{
+    margin: 40px;
+  
+    
+}
+ .page h1{
+    text-align: center;
+    padding-top: 10%;
+    font-size: 50px;
+    color: green;
+     
+ }
+ .page p{
+    text-align: center;
+    font-size: 20px;
+    padding-top: 2%;
+    opacity: 0.6;
+ }
+
+
+
+
+
+
+
+
+
+/*------------------------------ start footer  ---------------------------- */
+ 
+.footer {
+    background-color: rgb(45, 45, 45); 
+    margin-top: 100px;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.links h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: white;
+    margin-left: 200px;
+    padding-top: 100px;
+}
+
+
+
+.links p{
+    font-size: 18px;
+    font-family: sans-serif;
+    color: white;
+    margin-left: 240px;
+    padding-top: 25px;
+}
+ 
+.links p:hover{
+    cursor: pointer;
+}
+
+/* newslater  */
+.newslater h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: white;
+    margin-left: 100px;
+    padding-top: 100px;
+}
+
+.newslater input{
+    width: 370px;
+    height: 50px;
+    border: transparent;
+    border-radius: 5px;
+    margin-top: 40px;
+    text-align: center;
+    font-size: 16px;
+    outline: none;
+
+}
+
+
+.newslater button{
+    color: white;
+    width: 160px;
+    height: 50px;
+    font-size: 14px;
+    border-radius: 100px;
+    border: 1px solid white;
+    background-color: transparent;
+    margin-top: 30px;
+    margin-right: -200px;
+}
+
+
+.newslater button:hover{
+    background-color:#3a3939;
+    cursor: pointer;
+}
+
+
+
+.contact h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: white;
+    margin-right: 200px;
+    padding-top: 100px;
+   
+}
+
+
+.contact p,i{
+    margin-top: 20px;
+    color: white;
+    margin-right: 10px;
+}
+
+
+.contact p,i:hover{
+    cursor: pointer;
+}
+
+ /* sub footer  */
+
+
+
+ .footer-botton{
+    background-color: rgb(45, 45, 45); 
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+ }
+  
+ .footer-botton p{
+    color: white
+ }
+ .footer-botton p:hover{
+    color: aqua;
+ }
+  
+ 
+ 
+ .designer{
+    opacity: 0.25;
+    text-transform: uppercase;
+ }
+
+/* end sub footer  */
+ /* ---------------------------end foooter -------------------------------- */
+ 
+  
+

@@ -1,0 +1,116 @@
+  
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ .header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #f54299;
+    padding: 30px;
+ }
+
+ .logo h2{
+    font-size: 50px;
+    padding-top: 30px;
+    padding-left: 30px;
+    font-family: sans-serif;
+    color: white;
+ }
+ 
+nav ul {
+    display: flex;
+    list-style: none;
+    padding-top: 40px;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 25px;
+    padding: 25px;
+    color: white;
+    font-family: sans-serif;
+}
+nav ul li a:hover{
+    color: wheat;
+    transition: 1s;
+}
+
+
+/* ---------------------------------------------END navigation bar----------------------------------------------------- */
+
+
+ 
+
+
+/* start feedback */
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+
+body{
+    background-image: url(pictures.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+
+.regestraion-form  {
+    position: absolute;
+    top: 30%;
+    left: 35%;
+
+}
+.regestraion-form h1{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 44px 0 ;
+    color: black;
+
+}
+
+.regestraion-form p{
+    font-size: 22px;
+    margin: 25px 0;
+}
+
+.regestraion-form input{
+    font-size: 15px;
+    padding: 15px 10px;
+    width: 80%;
+    border: 0;
+    border-radius: 5px;
+    outline: none;
+}
+.regestraion-form button {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+    padding: 10px 15px;
+    width: 80%;
+    border: 0;
+    border-radius: 1px;
+    background: white;
+}
+
+
+.regestraion-form button:hover {
+    background-color: red;
+    transition: .6s;
+    color: white;
+}
+
+/* -------------------------------------end feedback------------------------------------- */
+
+
+
+
+
+

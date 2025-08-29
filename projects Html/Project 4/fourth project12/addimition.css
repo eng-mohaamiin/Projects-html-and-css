@@ -1,0 +1,155 @@
+
+
+/* this is a naviagation bar and menu */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+ }
+ body{
+    font-family: sans-serif;
+ }
+ .header{
+    background-color:navy;
+    padding: 30px;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+ }
+ .logo{
+    font-size: 40px;
+    color: fuchsia;
+    
+ 
+ }
+ nav ul{
+    display: flex;
+    list-style: none;
+    padding-top: 20px;
+ }
+ nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    margin-right: 15px ;
+    text-transform: uppercase;
+   
+  
+     
+ }
+  
+ nav ul li a:hover{
+    color:  red;
+    transition: 4s;
+ }
+
+ 
+ /* this is a form */
+
+
+
+ 
+ 
+*{
+   padding: 0;
+   margin: 0;
+   font-family: sans-serif;
+}
+
+
+body{
+  background-color:  palevioletred;
+   
+   
+}
+
+
+.regestraion-form { 
+   position: absolute;
+   top: 35%;
+   left: 30%;
+   transform: translate(-50,-50%);
+   width: 360px;
+   
+
+   
+
+}
+
+
+.regestraion-form h1{
+   font-size: 32px;
+   text-align: center;
+   text-transform: uppercase;
+   margin: 42px 0;
+
+
+}
+
+
+.regestraion-form p{
+   font-size: 20px;
+   margin: 17px 0;
+   color: white;
+
+}
+
+
+.regestraion-form input {
+   font-size: 16px;
+   padding: 15px 10px;
+   width: 100%;
+   border: 0;
+   border-radius: 6px;
+   outline: none;
+   
+  
+}
+.regestraion-form button {
+   font-size: 20px;
+   font-weight: bold;
+   margin: 20px 0;
+   padding: 10px 15px;
+   width: 50%;
+   border: 0;
+   border-radius: 6px;
+   background: white;
+}
+
+
+.regestraion-form button:hover {
+   background-color: teal;
+   transition: .6s;
+   color: white;
+}
+
+.btn{
+   background-color: #f9004d;
+   color: white;
+   text-decoration: none;
+   border: 3px solid  transparent;
+   font-weight: bold;
+   padding: 10px 25px;
+   border-radius: 32px;
+    
+   
+ 
+}
+.btn:hover{
+   transform: scale(1.2);
+}
+.btn:hover{
+   background-color: blue;
+   transition: 3s;
+}
+
+
+
+
+
+/*---------------------------- end form --------------------------- */
+
+
+

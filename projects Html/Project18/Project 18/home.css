@@ -1,0 +1,759 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.all{
+    background-color: #0f1410;
+    padding-bottom: 70px;
+    margin-bottom: 100px;
+}
+
+/* -------------------------------start header ------------------------------------ */
+.header{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    background-color: #0f1410;
+    width: 100%;
+    padding-bottom: 10px;
+    
+}
+
+.logo img{
+    margin-left: 100px;
+    margin-top: 35px;
+    width: 120px;
+}
+
+
+nav ul{
+    display: flex;
+    margin-top: 45px;
+    list-style: none;
+    margin-left: 100px;
+}
+nav ul li a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 17px;
+    font-family: sans-serif ;
+    color: #cacac9;
+}
+nav ul li a:hover{
+    color: white;
+}
+
+
+.btn1 button{
+    margin-right:140px ;
+    margin-top: 35px;
+    background-color: #02aa44;
+    color: white;
+    width: 150px;
+    height: 45px;
+    border-radius: 25px;
+    border: transparent;
+    font-size: 18px;
+}
+
+.btn1 button:hover{
+    background-color: #05993e;
+}
+
+
+
+/* -------------------------------end header ------------------------------------ */
+
+
+/* --------------------------------start hero section ------------------------ */
+.hero{
+    display: flex;
+    justify-content: space-between;
+}
+.img-apps{
+    display: flex;
+}
+.text-hero h2{
+     font-size:70px;
+     font-family: sans-serif;
+     color: white;
+     padding-top: 200px;
+     margin-left: 100px;
+}
+
+.text-hero p{
+    font-size:20px;
+    font-family: sans-serif;
+    color: #cacac9;
+    padding-top: 20px;
+    margin-left: 100px;
+}
+
+.img-hero img{
+    width: 500px;
+    margin-right: 300px;
+    margin-top: 180px;
+}
+
+
+.img-google img{
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+.img-play img{
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+
+/* --------------------------end hero section ------------------------ */
+
+/* ----------------------------start community ----------------------- */
+
+/* ------------------------community one -------------------------- */
+.contaienr-community {
+    display: flex;
+}
+
+ 
+.text-community p{
+    color: #02aa44;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-left: 300px;
+    margin-top:150px;
+}
+
+
+.text-community h2{
+    font-size: 35px;
+    font-family: sans-serif;
+    margin-left: 310px;
+    margin-top:20px;
+    line-height: 50px;
+}
+
+.container-img-color img{
+    width: 400px;
+    margin-left: 100PX;
+    margin-top: 150PX;
+
+}
+
+
+/*-----------------start community two ---------------- */
+
+
+ 
+ .img-community-two img{
+    width: 430px;
+    height: 300px;
+    margin-left: 300px;
+    margin-top: 100px;
+ }
+
+ .container-community-two {
+    display: flex;
+ }
+
+ .text-community-two h2{
+    font-size: 35px;
+    font-family: sans-serif;
+    margin-left: 60px;
+    margin-top:20px;
+    line-height: 50px;
+}
+  
+
+
+.text-community-two p{
+    color: #02aa44;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-left: 60px;
+    margin-top:110px;
+}
+
+
+/* ------------------------------end community --------------------------------- */
+
+
+/* --------------------------start stars ----------------------------- */
+
+.container-star{
+    display: flex;
+}
+.container-star{
+    background-color: #0f1410;
+    margin-top: 160px;
+    padding-bottom: 140px;
+}
+
+
+.text-star-one p{
+    color: white;
+    margin-left: 300px;
+    padding-top: 100px;
+    font-family: sans-serif;
+    font-size: 26px;
+    line-height: 35px;
+}
+
+.stars{
+    margin-left: 40px;
+}
+.stars i{
+    color: #fdc938;
+    margin-top: 120px;
+    margin-left:10px ;
+    font-size: 18px;
+   
+}
+
+.stars h3{
+    color: white;
+    margin-left: 10px;
+    padding-top: 10px;
+    font-family: sans-serif;
+    font-size: 25px;
+    line-height: 35px;
+}
+.stars p{
+    color: white;
+    margin-left: 10px;
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 35px;
+}
+
+.i-one svg{
+    width: 50px;
+    color: orangered;
+    margin-top: 100px;
+    margin-left: 40px;
+}
+
+
+
+.i-one h2{
+    color: white;
+    margin-left: 40px;
+    padding-top: 10px;
+    font-family: sans-serif;
+    font-size: 25px;
+    line-height: 35px;
+}
+.i-one p{
+    color: white;
+    margin-left: 40px;
+    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 35px;
+}
+
+
+
+
+
+
+ 
+.i-two svg{
+    width: 30px;
+    color: #02aa44;
+    margin-top: 105px;
+    margin-left: 120px;
+}
+
+.i-two h2{
+    color: white;
+    margin-left: 120px;
+    position: relative;
+    padding-top: -10px;
+    font-family: sans-serif;
+    font-size: 25px;
+    line-height: 35px;
+}
+.i-two p{
+    color: white;
+    margin-left: 120px;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+
+/*----------------------------- end stars ------------------------------------ */
+
+
+/*------------------------------ start communications -------------------------------- */
+
+.container-communication{
+    display: flex;
+    margin-top: 50px;
+    
+}
+
+/* color one  */
+.color {
+    background-color: #757deb;
+    color: white;
+    width: 70px;
+    height: 65px;
+    margin-left: 270px;
+    border-radius: 20px;
+    margin-top: -5px;
+    
+
+}
+.containerr-c-one svg{
+    margin-bottom: 100px;
+    width: 40px;
+    margin-left: 20px;
+    margin-top: 10px;
+   
+  
+    
+}
+
+
+.containerr-c-one h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: black;
+    margin-left: -90px;
+    width: 500px;
+    margin-top: -70px;
+}
+
+
+
+
+.containerr-c-one p{
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #6f6f6f;
+    margin-left: -100px;
+    width: 500px;
+    margin-top: 20px;
+    padding-bottom: 50px;
+    line-height: 27px;
+}
+
+
+
+
+
+
+/* color two  */
+.color-two {
+    background-color: #02aa44;
+    color: white;
+    width: 70px;
+    height: 65px;
+    margin-left: 340px;
+    border-radius: 20px;
+     padding: 13px;
+
+}
+.containerr-c-one-two svg{
+    margin-bottom: 100px;
+    width: 40px;
+    margin-left: 20px;
+    margin-top: 10px;
+   
+  
+    
+}
+
+
+.containerr-c-two h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: black;
+    margin-left: -90px;
+    width: 500px;
+    margin-top: 10px;
+}
+
+
+
+
+.containerr-c-two p{
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #6f6f6f;
+    margin-left: -100px;
+    width: 500px;
+    margin-top: 20px;
+    padding-bottom: 50px;
+    line-height: 27px;
+}
+
+
+
+
+
+
+
+
+/* color three  */
+.color-three {
+    background-color: orangered;
+    color: blue;
+    width: 70px;
+    height: 65px;
+    margin-left: 390px;
+    margin-top: -255px;
+    border-radius: 20px;
+     padding: 13px;
+
+}
+.containerr-c-three svg{
+    width: 40px;
+    color: white;
+    margin-left: 3px;
+   
+  
+    
+}
+
+
+.containerr-c-three h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: black;
+    margin-left: -90px;
+    width: 500px;
+    margin-top: 20px;
+    
+}
+
+
+
+
+.containerr-c-three p{
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #6f6f6f;
+    margin-left: -100px;
+    width: 500px;
+    margin-top: 20px;
+    padding-bottom: 50px;
+    line-height: 27px;
+}
+
+
+/*------------------------- end cummunication ------------------- */
+.color-customer{
+    background-color: #f6f4ed;
+    padding-bottom: 100px;
+    margin-bottom: 100px;
+}
+
+.text-btn-cus{
+    margin-top: 200px;
+}
+
+
+.text-customer p{
+    padding-top: 100px;
+    margin-left: 100px;
+    color: #02aa44;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+
+
+.text-customer h2{
+    padding-top: 10px;
+    margin-left: 100px;
+    font-size: 30px;
+    font-family: sans-serif;
+    line-height: 40px;
+}
+
+
+.text-btn-cus {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.customer-btn button{
+    margin-right: 100px;
+    margin-top: 100px;
+    border: transparent;
+    width: 160px;
+    height: 45px;
+    border: 2px solid #d3cacd;
+    border-radius: 25px;
+    font-size: 15px;
+    font-family: sans-serif;
+
+
+}
+
+
+
+/*----------------------- start cards ------------------ */
+
+.containerr-cards{
+    display: flex;
+}
+/* stat card one  */
+
+.card-color {
+    background-color: white;
+    margin-top: 70px;
+    margin-left: 100px;
+    width: 430px;
+    height: 380px;
+    border-radius: 10px;
+}
+
+.card-img img{
+    margin-top: 50px;
+    margin-left: 40px;
+}
+
+
+.text-card h2{
+    margin-left: 45px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: sans-serif;
+    line-height: 30px;
+}
+
+
+.logo-one img{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+
+.text-and-logo {
+    display: flex;
+}
+
+
+.text-logo h3{
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+
+
+
+.text-logo p{
+    margin-left: 10px;
+    margin-top: 5px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+
+/* card two  */
+
+.card-color-two{
+    background-color: white;
+    margin-top: 70px;
+    margin-left: 20px;
+    width: 430px;
+    height: 380px;
+    border-radius: 10px;
+}
+
+
+/* card three  */
+
+.card-color-three{
+    background-color: white;
+    margin-top: 70px;
+    margin-left: 20px;
+    width: 430px;
+    height: 380px;
+    border-radius: 10px;
+}
+
+
+/*-------------------------- end cards ---------------------------- */
+
+
+
+/* -----------------------start  million people ---------------------------- */
+
+.container-millons h2{
+    margin-left: 390px;
+    font-size: 30px;
+    font-family: sans-serif;
+
+}
+
+
+.container-millons p{
+    margin-left: 390px;
+    font-size: 23px;
+    font-family: sans-serif;
+    margin-top: 22px;
+
+    
+}
+
+
+.contaienr-app-store-and-google {
+    display: flex;
+}
+
+
+.google img{
+    width: 370px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    margin-left: 400px;
+    cursor: pointer;
+}
+
+.app-store img{
+    width: 370px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+
+/*---------------------------- end  million people----------------------------- */
+
+
+/* --------------------------start footer --------------------------- */
+
+.footer-and-sub-footer{
+    background-color: #0f1410;
+    color: #cacac9;
+}
+.container-footer{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom:100px;
+
+}
+
+
+.logo-2 img{
+    margin-left: 100px;
+    margin-top: 50px;
+    width: 120px;
+}
+
+
+.links h2{
+    color: white;
+    margin-top: 60px;
+    font-family: sans-serif;
+}
+
+.links p{
+    color: #d3cacd;
+    font-size: 16px;
+    font-family:sans-serif;
+    line-height: 35px;
+    padding-left: 7px;
+    cursor: pointer;
+}
+
+
+/* company  */
+.company h2{
+    color: white;
+    margin-top: 60px;
+    font-family: sans-serif;
+     
+
+}
+
+.company p{
+    color: #d3cacd;
+    font-size: 17px;
+    font-family:sans-serif;
+    line-height: 35px;
+    cursor: pointer;
+     
+}
+
+
+/* legal  */
+.legal h2{
+    color: white;
+    margin-top: 60px;
+    font-family: sans-serif;
+     
+}
+
+
+.legal p{
+    color: #d3cacd;
+    font-size: 16px;
+    font-family:sans-serif;
+    line-height: 35px;
+    padding-left: 7px;
+    cursor: pointer;
+}
+
+
+/* email  */
+.email{
+    margin-top: 50px;
+}
+.email p{
+    margin-right: 150px;
+    color: white;
+    font-size: 17px;
+    font-family: sans-serif;
+    padding-top: 10px;
+  
+}
+
+
+
+ 
+/* social-media */
+.social-media h2{
+    color: white;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+ 
+
+.social-media a i{
+    color: white;
+    text-decoration: none;
+    margin-top: 15px;
+    padding-left: 10px;
+    font-size: 20px;
+}
+
+.border{
+    border-bottom: 1px solid #4f4d4e;
+    width: 1450px;
+    margin-left: 30px;
+   
+     
+}
+
+
+/* sub-footer */
+ 
+
+.sub-footer p{
+    padding-top: 30px;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    padding-bottom: 30px;
+}

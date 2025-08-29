@@ -1,0 +1,525 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ .header{
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 2px 2px 10px rgb(0, 0, 0,0.15);
+   
+ }
+
+ 
+ .logo img{
+    margin-top: 40px;
+    margin-left: 70px;
+     width: 170px;
+ }
+
+ nav ul {
+    display: flex;
+    list-style: none;
+    margin-top: 50px;
+    margin-left: 400px;
+ }
+
+
+ nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding: 20px;
+   
+    
+ }
+
+ nav ul li a:hover{
+    color: #fdc938;
+ }
+ .active{
+    color: #fdc938;
+ }
+
+
+ .btn1 button{
+    margin-top: 40px;
+    margin-right: 100px;
+    font-size: 16px;
+    border: 2px solid ;
+    width: 120px;
+    height: 40px;
+    background-color: white;
+ }
+
+
+ .btn1 button:hover{
+   background-color: #fdc938;
+   color: white;
+  cursor: pointer;
+}
+
+/*------------------------------------- end header -------------------------------- */
+
+
+/* ----------------------------------start course one hero section -----------------------------*/
+
+
+
+.course-one-hero-section{
+   background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4)),  url(images/back1.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   height: 450px;
+
+}
+
+
+.course-one-hero-section h2{
+    text-align: center;
+    padding-top: 220px;
+    font-size: 40px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+
+/*------------------------------ end course one  hero  section  -------------------------*/
+
+
+ /* -----------------------------------start course one ---------------------------- */
+  .container-enrrol-and-image{
+   display: flex;
+   justify-content: space-between;
+  }
+ .image-one img{
+   width: 700px;
+   height: 500px;
+   margin-left: 100px;
+   margin-top: 100px;
+   border-radius: 10px;
+
+ }
+
+
+ 
+
+
+ .enroll{
+   margin-top: 130px;
+   margin-right: 300px;
+   
+
+ }
+
+ .enroll h1{
+   font-size: 25px;
+   font-family: sans-serif;
+ }
+ .i-one i{
+   font-size: 20px;
+   color: #654ce4;
+   margin-right: 15px;
+   padding-top: 30px;
+ }
+
+
+ .i-one span{
+   font-size: 20px;
+   color: #5f7185;
+ }
+ 
+
+ .I2{
+   margin-left: 100px;
+   margin-top: 20px;
+   color: #fdc938;
+ }
+ 
+
+ .P p{
+   color: #5f7185;
+   margin-left: 100px;
+   font-size: 18px;
+   font-family: sans-serif;
+   line-height: 27px;
+   margin-top: 15px ;
+ }
+ .container-enrrol-and-image button{
+   background-color:rgb(19, 19, 83);
+   color: white;
+   font-size: 16px;
+   margin-top: 30px;
+   border: transparent;
+   border-radius: 5px;
+   width: 170px;
+   height: 50px;
+ }
+
+
+ .container-enrrol-and-image button:hover{
+   background-color: rgb(39, 39, 140);
+   cursor: pointer;
+}
+
+
+.star-and-btn{
+   display: flex;
+}
+.text-star h1{
+   font-size: 20px;
+   font-family: sans-serif;
+   margin-left:100px;
+   margin-top: 20px;
+
+}
+
+
+.btn8 button{
+   margin-left: 100px;
+   margin-top: 30px;
+   font-size: 20px;
+   font-weight: 700;
+   border: transparent;
+   background-color: rgb(19, 19, 83);
+   color: #654ce4;
+   width: 100px;
+   height: 50px;
+   border-radius: 5px;
+   background-color: rgb(88, 56, 252, 0.1);
+}
+
+.instractor {
+   display: flex;
+}
+.img-three img{
+   width: 80px;
+   height: 80px;
+   object-fit: cover;
+   margin-left: 90px;
+   margin-top: 30px;
+   border-radius: 100px;
+}
+
+
+.text-cons h2{
+   margin-top: 50px;
+   margin-left: 30px;
+   font-family: sans-serif;
+}
+
+.text-cons p{
+   margin-top: 10px;
+   margin-left: 30px;
+   font-family: sans-serif;
+   color: #5f7185;
+   font-size: 18px;
+}
+
+.hrr{
+   width: 900px;
+   margin-left: 100px;
+   margin-top: 40px;
+  
+}
+
+
+/*---------------------------- start text course------ -------------------- */
+
+
+.text-course h1{
+   margin-top: 60px;
+   margin-left: 100px;
+   font-size: 25px;
+   font-family: sans-serif;
+}
+
+
+.text-course p{
+   margin-top: 25px;
+   margin-left: 100px;
+   font-size: 20px;
+   font-family: sans-serif;
+   color: #5f7185;
+   line-height: 27px;
+}
+
+.hr{
+   margin-left: 100px;
+   margin-top: 50px; 
+   width: 880px;
+}
+
+
+
+/* -------------------------end text course ------------------------------- */
+
+
+
+
+
+
+
+
+/*---------------------------- tart text and icon true--------------------------- */
+
+
+.text-true{
+   display: flex;
+
+}
+
+
+.icon-t i{
+   margin-left: 100px;
+   margin-top:30px;
+   font-size: 20px;
+   color: #654ce4;
+}
+
+
+.ppppp p{
+   margin-left:15px;
+   margin-top:30px;
+   font-size: 20px;
+   color: #5f7185;
+}
+
+ 
+
+
+
+/*------------------------------- course one--------- ---------------------- */
+
+ 
+
+
+
+
+ /*------------------------------- start footer -------------------------- */
+
+
+
+ .footer{
+   display: flex;
+   justify-content: space-between;
+   background-color: rgb(19, 19, 83);
+   margin-top: 130px;
+   padding-bottom: 100px;
+   
+}
+
+
+.products h1{
+   margin-top: 100px;
+   margin-left: 100px;
+   font-size: 25px;
+   font-family: sans-serif;
+   color: white;
+}
+
+
+
+.products p{
+   margin-top: 30px;
+   margin-left: 100px;
+   font-size: 20px;
+   font-family: sans-serif;
+   color: #7b838a;
+
+}
+
+.products p:hover{
+   color: white;
+   cursor: pointer;
+}
+
+
+
+
+/* quick links  */
+
+.quick h1{
+   margin-top: 100px;
+   font-size: 25px;
+   font-family: sans-serif;
+   color: white;
+}
+
+
+
+.quick p{
+   margin-top: 30px;
+   font-size: 20px;
+   font-family: sans-serif;
+   color: #7b838a;
+
+}
+
+.quick p:hover{
+   color: white;
+   cursor: pointer;
+}
+
+
+/*  features */
+
+.features h1{
+   margin-top: 100px;
+   font-size: 25px;
+   font-family: sans-serif;
+   color: white;
+}
+
+
+
+.features  p{
+   margin-top: 30px;
+   font-size: 20px;
+   font-family: sans-serif;
+   color: #7b838a;
+
+}
+
+.features p:hover{
+   color: white;
+   cursor: pointer;
+}
+
+
+
+
+/*  recourses */
+
+.recourses h1{
+   margin-top: 100px;
+   font-size: 25px;
+   font-family: sans-serif;
+   color: white;
+}
+
+
+
+.recourses  p{
+   margin-top: 30px;
+   font-size: 20px;
+   font-family: sans-serif;
+   color: #7b838a;
+
+}
+
+
+.recourses p:hover{
+   color: white;
+   cursor: pointer;
+}
+
+
+
+/* slatter  */
+
+.slatter h1{
+   margin-top: 100px;
+ 
+   font-size: 25px;
+   font-family: sans-serif;
+   color: white;
+}
+
+
+
+.slatter  p{
+   margin-top: 30px;
+   margin-right: 50px;
+   font-size: 20px;
+   font-family: sans-serif;
+   color: #7b838a;
+
+}
+
+.slatter p:hover{
+   color: white;
+   cursor: pointer;
+}
+
+
+
+/* start btn and input  */
+
+.inputs input{
+   margin-top: 30px;
+   background-color:#334f6c;
+   width: 230px;
+   height: 45px;
+   border: none;
+   color: white;
+   outline: none;
+   padding-left: 20px;
+}
+
+
+
+.inputs button{
+   margin-top: 30px;
+   background-color:#fdc938;
+   width: 100px;
+   height: 45px;
+   border: none;
+   color: black;
+}
+
+
+
+.inputs button:hover{
+   background-color:#f9d268 ;
+}
+
+
+/* sub footer  */
+
+
+.sub-footer{
+   display: flex;
+   justify-content: space-between;
+   background-color: rgb(19, 19, 83);
+   padding-bottom: 100px;
+
+}
+
+
+.sub p{
+   color: white;
+   font-size: 23px;
+   margin-left: 250px;
+   font-family: sans-serif;
+}
+
+
+/* icon-social */
+.icon-social{
+   margin-right: 100px;
+}
+.icon-social i{
+    margin-right: 10px;
+   font-size: 17px;
+   color: white;
+   background-color: #5f7185;
+   width: 33px;
+   height: 33px;
+   padding-left: 10px;
+   padding-top: 10px;
+}
+
+
+.icon-social i:hover{
+   background-color: #fdc938;
+   color: #2c2c2c;
+}
+
+
+
+
+/*-------------------------------- end footer ------------------------------ */

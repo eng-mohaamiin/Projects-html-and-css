@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+.all{
+     background-color:black;
+     padding-bottom: 100px;
+
+ 
+} 
+
+
+
+/* ------------------------------start header ------------------------------------ */
+ .header{
+    display: flex;
+    justify-content: space-between;
+ }
+ .logo img{
+    width: 230px;
+    margin-left: 50px;
+    
+ }
+
+ nav ul{
+    display: flex;
+    list-style: none;
+    margin-right: 100px;
+    margin-top: 60px;
+ }
+
+ nav ul li a{
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+ }
+
+nav ul li a:hover{
+    color: blue;
+    transition: 1s;
+}
+
+ /* --------------------------end header ---------------------------------- */
+ 
+
+
+ .hero{
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .t-hero h1{
+    margin-top: 200px;
+    margin-left: 100px;
+    font-size: 50px;
+    font-family: sans-serif;
+    color: white;
+ }
+
+
+ .t-hero p{
+    margin-top: 20px;
+    margin-left: 100px;
+    font-size: 17px;
+    font-family: sans-serif;
+    opacity: 0.8;
+    color: white;
+ }
+
+
+ .btn1 button{
+    margin-left: 100px;
+    margin-top: 20px;
+    width: 100px;
+    height: 45px;
+    background-color:  white;
+    border: none;
+    border-radius: 20px;
+    color: black;
+    font-size: 15px;
+ }
+
+
+ .btn1 button:hover{
+    background-color:rgb(221, 218, 218);
+ }
+
+
+
+ 
+ .hero img{
+    width: 380px;
+    height: 440px;
+    margin-right: 60px;
+    margin-top: 120px;
+ } 
+
+
+
+
+
+
+
+
+
+
+ /*---- start img one ------- */
+ .conainer{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 500px;
+ 
+   
+ }
+ 
+ .img1 img{
+    width: 100px;
+     height: 170px;
+     margin-left: 80px;
+  
+ }
+
+ .img1:hover{
+    transition: 1s;
+    transform: scale(1.1);
+ }
+
+ /*---- start img two ------- */
+ .img2 img{
+    width: 100px;
+    height: 170px;
+  
+ 
+        
+ }
+ .img2:hover{
+    transition: 1s;
+    transform: scale(1.1);
+ }
+
+
+  /*---- start img three ------- */
+ .img3 img{
+    width: 100px;
+    height: 170px;
+   
+ }
+
+ .img3:hover{
+    transition: 1s;
+    transform: scale(1.1);
+ }

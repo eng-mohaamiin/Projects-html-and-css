@@ -1,0 +1,1001 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ 
+.all{
+    background-image: linear-gradient(rgb(0,0,0,0.5),rgb(0,0,0,0.5)), url(images/travel.jpg);
+ background-repeat: no-repeat;
+ background-position: center;
+ background-size: cover;
+ height: 700px;
+     
+}
+ 
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+ 
+ 
+  
+/* -----------------------start navigation bar ------------------------------ */
+
+.logo h2{
+    font-size: 50px;
+    font-family: sans-serif;
+    padding-top: 80px;
+    padding-left:  100px;
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    padding-top: 100px;
+    list-style: none;
+}
+
+nav ul li a{
+     text-decoration: none;
+     padding: 25px;
+     font-size: 18px;
+     font-family: sans-serif;
+     color: white;
+}
+
+nav ul li a:hover{
+    color: wheat;
+    border-radius: 20px;
+}
+
+
+.btn1 button{
+    margin-top: 90px;
+    font-size: 20px;
+    margin-right: 50px;
+    width: 130px;
+    height:50px;
+    border: none;
+    border-radius: 10px;
+    background-color: #fabd02;
+    color: black;
+}
+
+.btn1 button:hover{
+    background-color: rgb(231, 229, 229);
+}
+
+/* ------------------------------end navigation bar ------------------------------- */
+
+
+
+
+
+
+/* -----------------------start  hero section ------------------------------ */
+.hero p{
+    padding-top: 10%;
+    padding-left: 45%;
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+    opacity: 0.8;
+}
+
+
+.hero h1{
+    padding-top:2%;
+    padding-left: 35%;
+    color: white;
+    font-size: 60px;
+    font-family: sans-serif;
+ 
+}
+
+.btn2{
+    display: flex;
+    justify-content: space-between;
+}
+.btn3 button{
+    margin-left: 600px;
+    margin-top: 10%;
+    width: 140px;
+    height:45px;
+    background-color: #fabd02;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    color: white;
+}
+
+
+.btn3 button:hover{
+    background-color: #d4a109;
+}
+
+
+.btn4 button{
+    margin-right:  600px;
+    margin-top: 10%;
+    width: 140px;
+    height:45px;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+}
+
+
+.btn4 button:hover{
+    background-color: rgb(231, 229, 229);
+}
+
+
+/* -----------------------End hero section ------------------------------ */
+  
+
+
+/*----------------------------- start next hero section ----------------------------------- */
+
+
+.n-hero{
+    background-color: #3771ce;
+    display: flex;
+    justify-content: space-between;
+    height: 300px;
+    padding-right: 90px;
+    
+}
+
+
+
+ /* ------part one ------------ */
+.p-1 h4{
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding-top: 110px;
+    padding-left: 150px;
+}
+
+
+
+
+.p-1 input{
+    margin-left: 140px;
+    margin-top: 20px;
+    width:240px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    padding-left: 15px;
+    color: #8d8888;
+    
+
+}
+
+
+
+
+
+ /* ------part Two  ------------ */
+
+
+ 
+ .p-2 h4{
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding-top: 110px;
+}
+
+
+
+
+.p-2 input{
+   
+    margin-top: 20px;
+    width:240px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: #8d8888;
+    
+
+}
+
+
+
+
+
+
+
+ /* ------part Three  ------------ */
+ .p-3 h4{
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding-top: 110px;
+}
+
+
+
+
+.p-3 input{
+   
+    margin-top: 20px;
+    width:240px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+     padding-left: 15px;
+     padding-right: 15px;
+     color: #8d8888;
+
+}
+ 
+
+ /* ------part Four  ------------ */
+ .p-4 h4{
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding-top: 110px;
+}
+
+
+
+
+.p-4 input{
+   
+    margin-top: 20px;
+    width:240px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: #8d8888;
+    
+
+}
+
+
+ 
+
+
+
+
+.btn10 button{
+    margin-top: 150px;
+    width:240px;
+    height: 60px;
+    border-radius: 30px;
+    border: none;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+
+.btn10 button:hover{
+    background-color:#4370ba;
+ 
+}
+ 
+
+/*----------------------------- End next hero section ----------------------------------- */
+ 
+
+ /* ----------------- start destination one --------------------------- - */
+ .desitation{
+    display: flex;
+   
+ }
+ 
+
+ /*-------------- part one ---------------- */
+ 
+ .btn-des{
+   background-color:white;
+    margin-top: 30px;
+    margin-left: 15px;
+    width: 350px;
+    height: 170px;
+    border-radius: 30px;  
+ 
+   
+ }
+
+ .btn-des h1{
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    margin-top: 15px;
+ }
+    
+ .btn-des p{
+    color: #3771ce;
+    margin-left: 30px;
+    font-size: 18px;
+    font-family: sans-serif;
+   
+ }
+
+
+ .desitation{
+   background-image: url(images/popular-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 380px;
+    height: 450px;
+    margin-left: 170px;
+ 
+    border-radius: 30px;
+    padding-top: 230px;
+ 
+
+    
+    
+ }
+ 
+
+ 
+ /* --btn start -- */
+ .btn-des button{
+    margin-top: 0;
+    margin-left: 200px;
+    background-color: #3771ce;
+    color: white;
+    border: none;
+    width:130px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 20px;
+    
+ }
+  
+
+
+/*---------------------------- start about pages ----------------------------------- */
+
+.about{
+    display: flex;
+    justify-content: space-between;
+}
+.about img{
+    margin-top: 17%;
+    margin-left: 12%;
+    width: 600px;
+    height: 420px;
+    margin-bottom: 20%;
+}
+
+
+.about2 h2{
+    margin-top: 33%;
+  
+    font-size: 45px;
+    font-family: sans-serif;
+}
+
+.about2 p{
+    margin-top:2%;
+    margin-right: 7%;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+
+/* --------------start card ----------------- */
+
+  .cards{
+    display: flex;
+    justify-content: space-between;
+}    
+/* -----card one  ----*/
+.card1 p{
+    margin-top: 0;
+    padding-top: 25%;
+    margin-left: 75px;
+    font-size: 40px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.card1 {
+    background-color: rgb(152, 151, 151);
+    width: 180px;
+    height: 160px;
+    border-radius: 3px;
+    margin-top: 10%;
+}
+.card1 h3{
+    margin-top:13%;
+    margin-left: 20%;
+    font-size: 17px;
+    font-family: sans-serif;
+    color: white;
+
+   
+}
+ 
+ /* -- ----card Two ------   */
+ .card2 p{
+    margin-top: 0;
+    padding-top: 25%;
+    margin-left: 80px;
+    font-size: 40px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.card2 {
+    background-color: rgb(152, 151, 151);
+    width: 180px;
+    height: 160px;
+    border-radius: 3px;
+    margin-top: 10%;
+   
+}
+.card2 h3{
+    margin-top: 13%;
+    margin-left: 27%;
+    font-size: 17px;
+    font-family: sans-serif;
+    color: white;
+
+   
+}
+
+
+/*----------- card three ---------- */
+
+
+.card3 p{
+    margin-top: 0;
+    padding-top: 25%;
+    margin-left: 80px;
+    font-size: 40px;
+    color: white;
+}
+
+.card3 {
+    background-color: rgb(152, 151, 151);
+    width: 180px;
+    height: 160px;
+    border-radius: 3px;
+    margin-top: 10%;
+    margin-right: 10%;
+    
+}
+.card3 h3{
+    margin-top: 13%;
+    margin-left: 27%;
+    font-size: 17px;
+    font-family: sans-serif;
+    color: white;
+
+   
+}
+
+
+
+/*------------------ end cards ----------------------- */
+
+/* ---------------------start btn cards ----------------- */
+
+.btn5 button{
+    margin-top: 10%;
+    font-size: 20px;
+    width: 210px;
+    height: 50px;
+    border: none;
+    border-radius: 2px;
+    background-color: #fabd02;
+    color: white;
+    padding-right: 20px;
+}
+
+.btn5 button:hover{
+    background-color:#e8ba32;
+    transition: 1s;
+    
+}
+
+/* --------------------------------------End about pages ------------------------ */
+ 
+
+
+/* --------------------------------- start checkouts ---------------------------------  */
+
+
+/* -- ---------- start level 1 ---------- - */
+.check h2{
+    text-align: center;
+    font-family: sans-serif;
+    color: rgb(172, 172, 239);
+   
+}
+
+.check h1{
+    text-align: center;
+    padding-top: 2%;
+    font-size: 50px;
+    font-family: sans-serif;
+    opacity: 0.8;
+     
+}
+
+
+
+.check p{
+    font-size: 25px;
+    padding-left:27% ;
+    padding-top:2% ;
+    opacity: 0.6;
+    font-family: sans-serif;
+    padding-bottom: 10%;
+}
+
+
+
+
+/* -- ---------- start level 2 ---------- -- */
+.checkout{
+    display: flex;
+    justify-content: space-between;
+}
+.sawiro img{
+    margin-left: 20%;
+    border-radius: 10px;
+    width: 430px;
+    height: 400px;
+    margin-bottom: 20%;
+}
+
+
+
+/* -- -------level 3 ----------- -- */
+ .n-checkout{
+    background-color:   rgb(251, 245, 245);
+    width: 540px;
+    height: 400px;
+    margin-left: 70px;
+     
+} 
+
+ 
+
+.n-checkout h2{
+    margin-left: 8%;
+    margin-top: 10%;
+    font-family: sans-serif;
+    opacity: 0.7;
+    font-size: 25px;
+
+}
+
+
+.n-checkout p{
+    margin-left: 5%;
+    margin-top: 5%;
+    font-family: sans-serif;
+    opacity: 0.7;
+    font-size: 17px;
+
+}  
+ 
+
+   
+ 
+
+/* -- -------level 4 ----------- -- */
+.s-checkout{
+    background-color:   #5985cd;
+    width: 400px;
+    height: 400px;
+    border-radius: 20px;
+    margin-right: 90px;
+    border-radius: 7px;    
+     
+} 
+ 
+ 
+ 
+.s-checkout h2{
+    margin-left: 20%;
+    margin-top: 10%;
+    font-family: sans-serif;
+    font-size: 25px;
+    color: white;
+
+}
+
+
+.s-checkout p{
+    text-align: center;
+    margin-top: 5%;
+    font-family: sans-serif;
+    font-size: 50px;
+    color: white;
+
+}
+
+.s-checkout h5{
+    padding-left: 40%;
+    padding-top: 2%;
+    font-size: 15px;
+    color: white;
+    font-family: sans-serif;
+
+}
+
+
+ 
+.btn6 button{
+    margin-left: 30%;
+    margin-top: 5%;
+    width: 140px;
+    height: 55px;
+    border-radius: 40px;
+    border: none;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+
+.btn6 button:hover{
+    background-color: #6281b2;
+
+}
+ 
+
+
+/* ------------ btn of check out --------------------------------------- - */
+
+
+
+.btn7 button{
+    margin-left: 40%;
+    font-family: sans-serif;
+    font-size: 15px;
+    background-color: #3771ce;
+    width: 240px;
+    height: 60px;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    margin-bottom: 10%;
+}
+
+
+
+.btn7 button:hover{
+    background-color: #22519d;
+}
+
+/*-------------------------------- end check out------------------------------------------- */
+ 
+
+
+/* ---------------------start photos from travel -------------------------- */
+
+
+.text3 p{
+    text-align: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: rgb(130, 130, 223);
+}
+
+.text3 h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: sans-serif;
+    margin-top: 1%;
+}
+
+ 
+
+/* ----------------------------------- start photos ---------------------------------- - */
+.g-images{
+    display: flex;
+    justify-content: space-between;
+   
+   
+}
+
+/* ---------------gallery one --------------------------- */
+.gallery1 img{
+    margin-left: 45%;
+    border-radius: 25px;
+    width: 400px;
+    height: 350px;
+    margin-bottom: 15%;
+ 
+ 
+}
+
+ 
+/* ---------------gallery Two --------------------------- */
+
+
+.gallery2 img{
+    margin-left: 180px;
+    border-radius: 25px;
+    width: 400px;
+    height: 350px;
+    margin-bottom: 15%;
+    
+ 
+}
+
+ 
+/* ---------------gallery Two --------------------------- */
+
+.gallery3 img{
+   margin-right: 70px;
+    border-radius: 25px;
+    width: 400px;
+    height: 350px;
+    margin-bottom: 15%;
+    
+    
+}
+ 
+
+/* ------------------------------End photos -------------------------------------- */
+ 
+
+
+/* --------------------------------start contact ---------------------------------- */
+.t-contact{
+    display: flex;
+    justify-content: space-between;
+    background-color: #3771ce;
+    padding-bottom: 100px;
+    padding-top: 120px;
+
+}
+.amiin h1{
+    padding-top: 1%;
+    padding-left: 150px;
+    font-size: 40px;
+    font-family: sans-serif;
+    color: white;
+}
+.amiin p{
+    padding-top: 2%;
+    padding-left: 150px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+  .btn8 button{
+    margin-top: 100px;
+    margin-right: 220px;
+    width: 170px;
+    height: 55px;
+    border: 2px solid white;
+    border-radius: 27px;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+} 
+
+
+.btn8 button:hover{
+    background-color:#4370ba;
+}
+ 
+/* --------------------------------End contact ---------------------------------- */
+ 
+
+/*---------------------- start footer --------------- */
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: 	#353935;
+    height: 450px;
+    
+}
+ 
+
+/*------ n-container ---------- */
+.n-container h1{
+    color: white;
+    font-size: 50px;
+    font-family: sans-serif;
+    margin-left: 200px;
+    padding-top: 100px;
+}
+
+.n-container p{
+    color:  #ddd;
+    font-size: 17px;
+    font-family: sans-serif;
+    margin-left: 200px;
+    margin-top: 20px;
+   line-height: 25px;
+    
+}
+
+
+/* ------contact ---------- */
+.contact h4{
+    color: white;
+    font-size: 30px;
+    font-family: sans-serif;
+ 
+    padding-top: 115px;
+}
+
+
+
+.contact p{
+    color: #ddd;
+    font-size: 15px;
+    font-family: sans-serif;
+    line-height: 20px;
+    margin-top: 20px;
+}
+
+
+.contact p:hover{
+    color: white;
+    cursor: pointer;
+}
+
+ 
+
+/*--------- pragraph ------------ */
+
+.pragraph p{
+    color: white;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-right: 100px;
+    padding-top: 115px;
+}
+
+
+.pragraph li  {
+    list-style: none;
+ }
+
+ .pragraph input{
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    padding-left: 20px;
+    margin-top: 30px;
+    width: 300px;
+    height: 55px;
+    border: none;
+    border-radius: 30px;
+    color: rgb(90, 89, 89);
+    outline: none;
+ }
+
+
+
+ .pragraph button{
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    padding-left: 20px;
+    margin-top: 30px;
+    width: 300px;
+    height: 55px;
+    border: 2px solid #ddd;
+    border-radius: 30px;
+    color: rgb(90, 89, 89);
+    background: transparent;
+    color: white;
+ }
+
+ .pragraph button:hover{
+    background-color: 	#474b47;
+    transition: 0.3S;
+    cursor: pointer;
+ }
+
+
+ /* -----------start sub footer ---------------- */
+
+
+ .sub-footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2e2d;
+  
+    padding-bottom: 25px;
+ }
+
+
+
+ .sub p{
+    color: white;
+    margin-left: 130px;
+    margin-top:40px;
+    font-size: 18px;
+    font-family: sans-serif;
+
+   
+ }
+ 
+
+ /* style="  color: white; margin-left: 700px; font-size: 17px; font-family: sans-serif; padding-top: 30px;" */
+
+
+ .text00 p{
+    color: #ddd;
+    margin-left: 600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    padding-top: 35px;
+    opacity: 0.8;
+ }
+ 
+
+ .text00 p:hover{
+    color: white;
+    transition: 0.5s;
+    cursor: pointer;
+ }
+
+
+ .text99 p{
+    color: #ddd;
+    font-size: 15px;
+    font-family: sans-serif;
+    padding-top: 35px;
+    opacity: 0.8;
+ }
+
+ .text99 p:hover{
+    color: white;
+    transition: 0.5s;
+    cursor: pointer;
+ }
+ 
+
+
+ .fAQ p{
+    color: #ddd;
+    margin-right: 200px;
+    font-size: 15px;
+    font-family: sans-serif;
+    padding-top: 35px;
+    opacity: 0.8;
+ }
+
+ .fAQ p:hover{
+    color: white;
+    transition: 0.5s;
+    cursor: pointer;
+ }
+ 
+
+ 
+ /*-----------------------------end footer--------------------------------------- */
+ 

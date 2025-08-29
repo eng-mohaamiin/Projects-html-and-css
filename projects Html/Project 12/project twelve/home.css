@@ -1,0 +1,779 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+
+ .header{
+    display: flex;
+    justify-content: space-between;
+ }
+.all{
+    background-image: linear-gradient(to bottom , #e78db6, #f8e0eb);
+    padding-bottom: 200px;
+}
+/*-------------------------- start navigation bar ---------------------------- */
+ .logo h1{
+    padding-top: 50px;
+    padding-left: 40px;
+    font-size: 50px;
+    font-family: sans-serif;
+ }
+
+ nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 70px;
+    margin-right: 100px;
+}
+nav ul li a{
+    text-decoration: none;
+    /* padding: 50px; */
+    font-size: 20px;
+    font-family: sans-serif;
+    color: black;
+   
+}
+nav ul{
+    gap: 100px;
+}
+/* 
+
+nav ul li a:hover{
+    color: rgb(24, 167, 167);
+} */
+
+/* span:hover{
+    color: teal;
+    border-bottom:2px solid teal;
+    padding-bottom: 5px;
+    
+} */
+ 
+ 
+
+nav ul li a::after{
+    content: '';
+    display: block;
+    background-color: teal;
+    height: 2px;
+    width: 0;
+    transition: 0.3s;
+}
+nav ul li a:hover:after{
+    width: 100%;
+}
+nav ul li a:hover{
+    color: teal;
+}
+
+
+
+/* --------------------------------start navigation bar------------------------- */
+
+
+
+
+
+
+/* ------------------------------start hero section -------------------------------- */
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+}
+.t-hero p{
+    padding-top: 150px;
+    padding-left: 150px;
+    font-size: 40px;
+    font-family: sans-serif;
+}
+
+
+.t-hero h2{
+    padding-top: 200px;
+    padding-left: 150px;
+    font-size: 50px;
+    font-family: sans-serif;
+    color: teal;
+}
+ 
+
+
+.hero img{
+    width: 350px;
+    height: 330px;
+    margin-right: 190px;
+    margin-top: 200px;
+}
+
+
+.t-hero h1{
+    padding-left: 930px;
+   
+}
+
+
+
+.btn1 button{
+    margin-left: 150px;
+    margin-top: 65px;
+    width: 130px;
+    height: 45px;
+    font-size: 20px;
+    border: none;
+    background-color: teal;
+    border-radius:8px;
+    color: white;
+
+}
+
+.btn1 button:hover{
+    background-color: rgb(15, 155, 155);
+    transition: 1s;
+}
+
+
+/*---------------------------- end hero section ----------------------------- */
+
+
+
+
+
+
+
+/* ---------------------------start about ------------------------------------- */
+
+.about{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+.t-about{
+    margin-top: 250px;
+}
+
+.t-about h1{
+    padding-left: 250px;
+    font-size: 50px;
+    font-family: sans-serif;
+}
+
+
+.t-about p{
+    padding-left: 250px;
+    font-size: 18px;
+    padding-top: 20px;
+    line-height: 25px;
+}
+
+.t-about h3{
+    padding-left: 250px;
+    font-size: 25px;
+    font-family: sans-serif;
+    padding-top: 20px;
+}
+
+
+
+.about img{
+    margin-right: 200px;
+    margin-top: 200px;
+    width: 400px;
+    height: 380px;
+}
+
+
+.btn2 button{
+    margin-top: 20px;
+    margin-left: 250px;
+    font-size: 18px;
+    width: 150px;
+    height: 50px;
+    font-family: sans-serif;
+    border-radius: 10px;
+    background-color: teal;
+    color: white;
+    border: transparent;
+}
+
+.btn2 button:hover{
+    background-color: rgb(6, 156, 156);
+    transition: 1s;
+    transform: scale(1.04);
+}
+
+
+/* ----------------------------end about -------------------------- */
+
+
+.watches{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+
+
+/* ------------------------start cards ---------------------------- */
+
+/*--------------- watch one ----------------- */
+.w-1{
+ background-color:  #ddd;
+ width: 320px; 
+ height: 490px;
+ margin-bottom: 200px;
+ margin-left: 270px;
+ margin-top: 120px;
+ border-radius: 3px;
+
+
+}  
+.w-1:hover{
+    transform: scale(1.02);
+    transition: 1s;
+}
+
+.w-1 img{
+    padding-top: 15px;
+     width: 300px;
+      
+}
+
+.w-1 h2{
+    padding-left: 110px;
+    font-size: 30px;
+    font-family: sans-serif;
+}
+
+.w-1  p{
+    padding-top: 10px;
+    padding-left: 110px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+
+.btn3 button{
+    margin-left: 90px;
+    margin-top: 20px;
+    width: 120px;
+    height: 50px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.btn3 button:hover{
+    background-color: rgb(66, 64, 64);
+    transition: 1s;
+    transform: scale(1.04);
+}
+
+
+
+
+
+/*--------------- watch Two ----------------- */
+.w-2{
+    background-color:  #ddd;
+    width: 320px; 
+    height: 490px;
+    margin-bottom: 200px; 
+    margin-top: 120px;
+    border-radius: 3px;
+   
+   
+   }  
+
+   .w-2:hover{
+    transform: scale(1.02);
+    transition: 1s;
+}
+   
+   .w-2 img{
+       padding-top: 15px;
+        width: 300px;
+         
+   }
+   
+   .w-2 h2{
+       padding-left: 110px;
+       font-size: 30px;
+       font-family: sans-serif;
+   }
+   
+   .w-2  p{
+       padding-top: 10px;
+       padding-left: 110px;
+       font-size: 20px;
+       font-family: sans-serif;
+   }
+   
+   
+   .btn3 button{
+       margin-left: 90px;
+       margin-top: 20px;
+       width: 120px;
+       height: 50px;
+       border: none;
+       background-color: black;
+       color: white;
+       border-radius: 5px;
+       font-size: 20px;
+   }
+   
+   .btn3 button:hover{
+       background-color: rgb(66, 64, 64);
+       transition: 1s;
+       transform: scale(1.04);
+   }
+
+
+
+
+
+   /*--------------- watch Three ----------------- */
+.w-3{
+    background-color:  #ddd;
+    width: 320px; 
+    height: 490px;
+    margin-bottom: 200px;
+    margin-right: 260px;
+    margin-top: 120px;
+    border-radius: 3px;
+   
+   
+   }  
+   
+   .w-3:hover{
+    transform: scale(1.02);
+    transition: 1s;
+}
+   .w-3 img{
+       padding-top: 15px;
+        width: 300px;
+         
+   }
+   
+   .w-3 h2{
+       padding-left: 110px;
+       font-size: 30px;
+       font-family: sans-serif;
+   }
+   
+   .w-3  p{
+       padding-top: 10px;
+       padding-left: 110px;
+       font-size: 20px;
+       font-family: sans-serif;
+   }
+   
+   
+   .btn3 button{
+       margin-left: 90px;
+       margin-top: 20px;
+       width: 120px;
+       height: 50px;
+       border: none;
+       background-color: black;
+       color: white;
+       border-radius: 5px;
+       font-size: 20px;
+   }
+   
+   .btn3 button:hover{
+       background-color: rgb(66, 64, 64);
+       transition: 1s;
+       transform: scale(1.04);
+   }
+
+
+
+   /* -------------------------end cards --------------------- */
+
+   .n-hero::before{
+    content: "";
+    background-color: rgb(0,0 , 0,0.2);
+    position: absolute;
+    inset: 0;
+   }
+ 
+   /*-------------------- start next hero section ------------------------------ */
+   .n-hero{
+    background-attachment: fixed;
+    margin-top: 80px;
+    background-image: url(images/geneve\ watch.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 100px;
+    width: 1510px;
+    height: 400px;
+    position: relative; */
+   }
+
+   .n-hero h2{
+    text-align: center;
+    font-size: 30px;
+    font-family: cursive;
+   padding-top: 200px;
+   color: white;
+   }
+   
+   .n-hero h1{
+    text-align: center;
+    font-size: 45px;
+    font-family: sans-serif;
+    padding-top: 20px;
+    color: white;
+   }
+
+
+   .btn4 button{
+    margin-top: 20px;
+    margin-left: 700px;
+    width: 120px;
+    height: 50px;
+    border: none;
+    border-radius: 3px;
+    background-color: bisque;
+    margin-bottom: 100px;
+   }
+
+   .btn4 button:hover{
+    background: rgb(235, 211, 183);
+    transform: scale(1.06);
+    transition: 1s;
+   }
+
+ /*-------------------- End next hero section ------------------------------ */
+ 
+ .collection{
+    display: flex;
+    justify-content: space-between;
+ }
+
+
+ 
+ /* ----------------------start collection ------------------------- */
+ 
+
+
+ /*----------- img one ------------- */
+ 
+
+ .image1:hover{
+    background-color: wheat;
+    height: 500px;
+    transition: 1s;
+ }
+ .image1{
+    background-color: #ddd;
+    width: 300px;
+    height: 430px;
+    margin-bottom: 200px;
+    margin-top: 100px;
+ }
+
+ .image1{
+    margin-left: 270px;
+ }
+ .image1 img{
+    width: 300px;
+    height: 300px;
+ }
+  .image1 h2{
+    padding-left: 50px;
+    font-family: sans-serif;
+
+ }  
+
+
+ .image1 p{
+    padding-left: 140px;
+    padding-top: 15px;
+    font-size: 20px;
+    font-family: sans-serif;
+ }
+
+
+
+
+
+
+
+
+
+ /*---------------- img two ---------------- */
+ .image2:hover{
+    background-color: #e78db6;
+    height: 500px;
+    transition: 1s;
+ }
+ 
+
+ .image2{
+    background-color: #ddd;
+    width: 300px;
+    height: 430px;
+    margin-bottom: 200px;
+    margin-top: 100px;
+ }
+
+
+ .image2 img{
+    width: 300px;
+    height: 300px;
+ }
+  .image2 h2{
+    padding-left: 50px;
+    font-family: sans-serif;
+
+ }  
+
+
+ .image2 p{
+    padding-left: 140px;
+    padding-top: 15px;
+    font-size: 20px;
+    font-family: sans-serif;
+ }
+
+
+
+
+
+/*---------- img three --------------- */
+.image3:hover{
+    background-color: teal;
+    height: 500px;
+    transition: 1s;
+ }
+
+ .image3{
+    margin-right: 900px;
+ }
+ 
+ .image3{
+    background-color: #ddd;
+    width: 300px;
+    height: 430px;
+    margin-right: 280px;
+    margin-bottom: 200px;
+    margin-top: 100px;
+ }
+
+
+ .image3 img{
+    width: 300px;
+    height: 300px;
+ }
+  .image3 h2{
+    padding-left: 50px;
+    font-family: sans-serif;
+
+ }  
+
+
+ .image3 p{
+    padding-left: 140px;
+    padding-top: 15px;
+    font-size: 20px;
+    font-family: sans-serif;
+ }
+
+
+
+
+ /* ----------------------------end collection -------------------------- */
+ 
+ 
+ /*---------------------------------- start subscribe ------------------------------- */
+.subscribe{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 188, 64);
+    width: 900px;
+    height: 300px;
+    margin-left: 300px;
+    margin-top: 100px;
+    margin-bottom: 200px;
+}
+
+
+  
+
+
+ .t-sub h1{
+    padding-top: 70px;
+    padding-left: 70px;
+    font-family: sans-serif;
+    opacity: 0.8;
+ }
+
+
+
+ 
+ .t-sub p{
+    padding-top: 20px;
+    padding-left: 70px;
+    font-family: sans-serif;
+    opacity: 0.8;
+    line-height: 25px;
+ }
+
+
+
+ /*------------- start btn --------- */
+ 
+ .btn_input{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 150px;
+    margin-right: 80px;
+ }
+
+
+ .btn6 input{
+    width: 190px;
+    height: 45px;
+    border: transparent;
+    padding-left: 15px;
+    
+
+ }
+
+
+ .btn7 button{
+    width: 120px;
+    height: 45px;
+    border: transparent;
+    background-color: black;
+    color: white;
+ }
+
+
+
+ /*---------------------------------- End  subscribe ------------------------------- */
+
+
+
+
+
+ /* ----------------------start footer ---------------------------- */
+
+ .footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ddd;
+    padding-bottom: 140px;
+ }
+
+
+ /*--------- part one -------------- */
+ .our h2{
+    margin-left: 200px;
+    font-size: 25px;
+    font-family: sans-serif;
+    padding-top: 80px;
+ }
+
+ .our p{
+    margin-left: 240px;
+    margin-top: 20px;
+    font-size: 17px;
+    font-family: sans-serif;
+    opacity: 0.6;
+    line-height:13px;
+ }
+
+
+
+
+ 
+
+ /*--------- part Two -------------- */
+ .about3 h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    padding-top: 80px;
+ }
+
+ .about3 p{
+    margin-top: 20px;
+    font-size: 17px;
+    font-family: sans-serif;
+    opacity: 0.6;
+    line-height:13px;
+ }
+
+
+
+
+
+ 
+ /*--------- part Three -------------- */
+ .product h2{
+    font-size: 25px;
+    font-family: sans-serif;
+    padding-top: 80px;
+ }
+
+ .product p{
+    margin-top: 20px;
+    font-size: 17px;
+    font-family: sans-serif;
+    opacity: 0.6;
+    line-height:13px;
+ }
+
+
+
+
+  /*--------- part Four -------------- */
+  .icons h2{
+    font-size: 35px;
+    font-family: sans-serif;
+    margin-right: 200px;
+    padding-top: 80px;
+ }
+
+ .icons a{ 
+  
+    font-size: 17px;
+    font-family: sans-serif;
+    line-height:13px;
+ }
+
+ .icons a i{
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 25px;
+    margin: 5px; 
+    color: black;
+    opacity: 0.7;
+ }
+
+ 
+
+
+
+.sub p{
+    text-align: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    opacity: 0.7;
+    background-color: #e4dddd;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+ 

@@ -1,0 +1,1559 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.all{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.6)), url(images/home-background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 800px;
+}
+
+ 
+.header{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+/*------------- start logo --------------- */
+
+
+.logo h2{
+    margin-top: 50px;
+    padding-left: 50px;
+    font-size:40px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+/*------------- end logo --------------- */
+
+
+
+/* ---------------------------- --start navigation bar ------------------------ */
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding-top: 60px;
+    font-size: 20px;
+    font-family: sans-serif;
+
+}
+
+
+nav ul li a{
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+
+}
+
+
+nav ul li a:hover{
+    color: rgb(219, 215, 215);
+    transition: 1s;
+}
+
+
+ 
+
+/* ------------------------------end navigation ---------------------------------- */
+
+
+
+
+
+/* -----------------------------start btns of navigation bar ------------------------ */
+
+
+/* --------------------------------- start btns ------------------------------ ------ */
+.btns {
+    display: flex;
+    padding-top: 60px;
+}
+
+
+/* btns one  */
+.btn1 button{
+  
+    font-size: 22px;
+    margin-right: 30px;
+     border: none;
+     background: transparent;
+     color: white;
+    
+}
+
+
+.btn1 button:hover{
+    color: rgb(244, 227, 205);
+    cursor: pointer;
+}
+
+ /* btns two  */
+.btn2 button{
+    border: none;
+    font-size: 15px;
+    background-color: #004047;
+    color: white;
+    width: 85px;
+    height: 38px;
+    border-radius: 15px;
+    margin-right: 50px;
+}
+
+
+.btn2 button:hover{
+    background-color: #02636e;
+    transition: 1s;
+    cursor: pointer;
+}
+
+
+
+
+/*------------------------------ end navigation bar -------------------------------- */
+
+
+
+
+/* ----------------------------start hero section -------------------------------- */
+
+.text-hero h5{
+    margin-top: 120px;
+    margin-left: 700px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    opacity: 0.8;
+    font-family: cursive;
+}
+
+
+
+.text-hero h1{
+    margin-top: 20px;
+    margin-left: 500px;
+    color: white;
+    font-size: 60px;
+    font-family: sans-serif;
+    line-height: 75px;
+
+}
+
+
+
+.text-hero p{
+    color: white;
+    padding-left: 550px;
+    font-size: 20px;
+    padding-top: 20px;
+    opacity: 0.9;
+}
+
+ 
+
+
+/* btn3 of hero section  */
+
+ .btn3 button{
+    width: 500px;
+    height: 55px;
+    border: none;
+    margin-left: 550px;
+    margin-top: 40px;
+    border-radius: 30px;
+
+ }
+
+ 
+
+ .search {
+    margin-left: 560px;
+    margin-top: 30px;
+    display: flex;
+    background-color: white;
+    width: 530px;
+    height: 45px;
+    border-radius: 15px;
+ }
+
+
+
+ .btns5 button{
+    margin-left: 195px;
+    margin-top: 7px;
+    border: none;
+    border-radius: 15px;
+    background-color: #004047;
+    color: white;
+    width: 70px;
+    height: 34px;
+    font-size: 14px;
+    
+ }
+
+ .btns5 button:hover{
+    background-color: #02636e;
+    transition: 1s;
+    cursor: pointer;
+ }
+
+
+ .inputss input{
+    margin-top: 12px;
+    font-size: 14px;
+    margin-left: 15px;
+    width: 220px;
+    border: transparent;
+    background: transparent;
+    outline: none;
+
+ 
+
+ }
+
+
+ .inputss ::placeholder{
+    border: transparent;
+ }
+
+
+ 
+
+ .icon i{
+    margin-top: 10px;
+    color: gray;
+    margin-left: 10px;
+ }
+
+
+ /* -------------------------------end hero section ----------------------- */
+
+
+
+
+
+/*------------ start icons -------------------- */
+
+
+.icons {
+    display: flex;
+    justify-content: space-between;
+}
+ /* icon1  */
+
+
+ .icon1 img{
+    margin-top: 180px;
+    margin-left: 240px;
+    width: 120px;
+ }
+
+ .icon1 h1{
+    margin-left: 170px;
+    font-size: 18px;
+    font-family: sans-serif;
+    margin-top: 30px;
+    opacity: 0.8;
+ }
+
+
+ .icon1 p{
+    margin-left: 140px;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    opacity: 0.7;
+    line-height: 23px;
+ }
+
+
+
+
+
+/* icon two  */
+
+
+.icon2 img{
+   margin-left: 100px;
+   margin-top: 180px;
+    width: 120px;
+}
+
+
+.h1 {
+    font-size: 18px;
+    font-family: sans-serif;
+    margin-top: 30px;
+    opacity: 0.8;
+    margin-left: 50px;
+}
+
+
+.p-1 {
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    opacity: 0.7;
+    line-height: 23px;
+    padding-left: 30px;
+     
+}
+
+ 
+
+
+
+/* icon three  */
+
+
+.icon3 img{
+    margin-right: 300px;
+    margin-top: 180px;
+     width: 120px;
+ }
+ 
+ 
+ .h2 {
+     font-size: 18px;
+     font-family: sans-serif;
+     margin-top: 30px;
+     opacity: 0.8;
+  
+ }
+ 
+ 
+ .p-2 {
+     font-size: 15px;
+     font-family: sans-serif;
+     margin-top: 20px;
+     margin-bottom: 100px;
+     opacity: 0.7;
+     line-height: 23px;
+     margin-right: 00px;
+      
+ }
+ 
+ 
+   
+ /*---------------------------- end icons ------------------------------- */
+
+
+
+
+
+ /* ----------------------------start text cards ------------------------------ */
+ 
+ .start-text-cards{
+    display: flex;
+    justify-content: space-between;
+ }
+ .text1 p{
+    margin-left: 120px;
+    font-size: 20px;
+    margin-top: 100px;
+ }
+
+
+ .text1 h2{
+    margin-left: 120px;
+    font-size: 40px;
+    margin-top: 30px;
+    font-family: sans-serif;
+    line-height: 55px;
+    margin-bottom: 50px;
+ }
+
+ .c-pr {
+    margin-right: 130px;
+    margin-top: 120px;
+    font-size: 17px;
+    opacity: 0.7;
+    line-height: 27px;
+ }
+
+
+
+ .text-2 button{
+    margin-top: 30px;
+    border: none;
+    font-size: 25px;
+    background-color: transparent;
+    font-weight: bold;
+ }
+
+
+  /* ----------------------------end text cards ------------------------------ */
+
+
+
+
+
+/* ----------------------section one  cards images------------------ -------------------- */
+
+.next-h {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* -------part one ------- */
+/* image one  */
+.next-hero-s{
+    background-image: url(images/home-background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 680px;
+    height: 360px;
+    margin-left: 100px;
+    margin-top: 100px;
+    border-radius: 17px;
+    margin-bottom: 20px;
+}
+  .next-hero-s h1{
+    font-size: 25px;
+    font-family: sans-serif;
+    padding-top: 280px;
+    margin-left: 20px;
+    color: white;
+
+
+  }
+
+
+/* image two  */
+  .h5 {
+    background-image: url(images/destinations-1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-top: 100px;
+    margin-right:140px;
+    width: 580px;
+    height: 360px;
+    border-radius: 13px;
+  }
+
+  .h5 h2{
+    padding-top: 280px;
+    padding-left: 20px;
+    color: white;
+    font-size: 30px;
+    font-family: sans-serif;
+    
+  }
+
+
+
+
+
+   /*--------- part two --------*/
+   /* image three  */
+   .third-h{
+    display: flex;
+   }
+
+   .part-two{
+    background-image: url(images/destinations-2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 400px;
+    height: 340px;
+    margin-left: 100px;
+    border-radius: 13px;
+    margin-bottom: 30px;
+   }
+
+
+   .h3 {
+    padding-left: 20px;
+    padding-top: 280px;
+    color: white;
+    font-size: 30px;
+    font-family: sans-serif;
+
+   }
+
+
+
+   /* image four */
+   .parttwo {
+    background-image: url(images/destinations-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 580px;
+    height: 340px;
+    margin-left: 15px;
+    border-radius: 17px;
+}
+
+.h3-h {
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+     margin-top: 280px;
+     margin-left: 20px;
+}
+
+
+
+
+
+
+   /* image five */
+
+.image5{
+    background-image: url(images/destinations-4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 300px;
+    height: 340px;
+    margin-left: 20px;
+    border-radius: 17px;
+}
+
+
+.image h2{
+    color: white;
+    font-size: 25px;
+    font-family: sans-serif;
+     margin-top: 280px;
+     margin-left: 20px;
+}
+
+/* -------------------------------- end  section one cards images----------------------  */
+
+
+
+
+/* ------------------------------start section two cards images--- --------------- */
+/* part one  */
+.sections{
+    display: flex;
+}
+
+ 
+.text-sec h5{
+    margin-top: 200px;
+    margin-left: 100px;
+    font-size: 17px;
+    font-family: sans-serif;
+    opacity: 0.7;
+}
+
+
+
+.text-sec h2{
+    margin-top: 20px;
+    margin-left: 100px;
+    font-size: 50px;
+    font-family: sans-serif;
+    
+}
+
+
+.text-sec p{
+    margin-top: 20px;
+    margin-left: 100px;
+    font-size: 17px;
+    
+}
+
+
+
+.airplane{
+    display: flex;
+}
+
+
+.btn6 button{
+    margin-left: 130px;
+    margin-top: 120px;
+    background-color:#004047;
+    width: 100px;
+    height: 30px;
+    border: transparent;
+    color: white;
+    border-radius: 13px;
+    font-size: 15px;
+}
+
+
+.btn6 button:hover{
+    background-color: #02636e;
+    transition: 1s;
+    cursor: pointer;
+}
+
+
+
+
+.img-airplane img{
+    width: 300px;
+    margin-left: 280px;
+    margin-top: 50px;
+}
+ 
+
+
+
+
+
+
+.text-sections{
+    display: flex;
+    background-image: url(images/featured-1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 550px;
+    height: 330px;
+    margin-top: 270px;
+    border-radius: 15px;
+    margin-left: 70px;
+    
+}
+
+
+
+.t-one h2{
+    margin-top: 240px;
+    margin-left: 35px;
+    font-size: 25px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+
+
+.t-one h5{
+ 
+    margin-left: 35px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+.t-one p{
+    margin-left: 35px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+   
+}
+
+
+
+
+
+.text2 p{
+    margin-top: 280px;
+    margin-left: 120px;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+
+
+
+/* ------------------part two -------------------- */
+
+
+.t-sec2{
+    display: flex;
+    background-image: url(images/featured-2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 620px;
+    height: 330px;
+    margin-left: 130px;
+    border-radius: 15px;
+    margin-top: 20px;
+
+}
+
+.t-sec h2{
+    margin-top: 250px;
+    padding-left: 30px;
+    font-size: 25px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+
+
+.t-sec p{
+    margin-top: px;
+    padding-left: 30px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+ 
+
+ .t-sec{
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .container2 p{
+    margin-top: 295px;
+    margin-left: 200px;
+ }
+
+
+
+/*-------------- part three ---------------- */
+
+.container{
+    display: flex;
+}
+
+
+.container-s{
+    background-image: url(images/featured-3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 660px;
+    height: 330px;
+    margin-left: 30px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+
+.container-s{
+    display: flex;
+}
+
+
+.container-se2 h2{
+    margin-top: 240px;
+    padding-left: 30px;
+    font-size: 25px;
+    font-family: sans-serif;
+    color: white;
+
+}
+
+
+
+.container-se2 p{
+    padding-left: 30px;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: white;
+
+}
+
+
+.d p{
+    color: white;
+    margin-top: 280px;
+    margin-left: 340px;
+    font-size: 20px;
+}
+
+
+
+/*------------------------------ end section two ----------------------------- */
+
+
+/*---------------------------- start section three --------------------------- */
+
+.background-cover{
+    background-image: url(images/section-background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 760px;
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+
+.background-cover {
+    text-align: center;
+}
+
+.background-cover h2{
+    color: white;
+    font-size: 50px;
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+
+
+/*----------------------------- start cards -------------------------- */
+.container-cards{
+    display: flex;
+}
+
+/* card one  */
+
+
+.color{
+    background-color: white;
+    width: 430px;
+    height: 200px;
+    margin-left: 100px;
+    margin-top: 40px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.container-1{
+    display: flex;
+}
+
+
+.card-img img{
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: -330px;
+    background: transparent;
+    border: 10px solid white;
+}
+
+
+.card-img p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+.card-text h2{
+    margin-top: 35px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+}
+
+.card-text p{
+    margin-top: 3px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+    
+}
+
+
+
+
+
+
+
+
+
+/* --------------------card two ------------- */
+
+
+
+.color2{
+    background-color: white;
+    width: 430px;
+    height: 200px;
+    margin-left: 15px;
+    margin-top: 40px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.container-2{
+    display: flex;
+}
+
+
+.card-img2 img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: -330px;
+    background: transparent;
+    border: 10px solid white;
+}
+
+
+.card-img2 p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+.card-text2 h2{
+    margin-top: 35px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+}
+
+.card-text p{
+    margin-top: 3px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+    
+}
+
+
+
+
+
+
+
+/* --------------------card three ------------- */
+
+
+
+.color3{
+    background-color: white;
+    width: 430px;
+    height: 200px;
+    margin-left: 15px;
+    margin-top: 40px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.container-3{
+    display: flex;
+}
+
+
+.card-img3 img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: -330px;
+    background: transparent;
+    border: 10px solid white;
+}
+
+
+.card-img3 p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+.card-text3 h2{
+    margin-top: 35px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+}
+
+.card-text3 p{
+    margin-top: 3px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+    
+}
+
+
+
+
+
+ /* --------------------------start part two cards ------------------ */
+
+
+
+
+/* card four  */
+ 
+.color4{
+    background-color: white;
+    width: 430px;
+    height: 200px;
+    margin-left: 100px;
+    margin-top:  -15px;
+    border-radius: 15px;
+    
+    
+}
+
+.container-4{
+    display: flex;
+}
+
+
+.card-img4 img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: -330px;
+    background: transparent;
+    border: 10px solid white;
+}
+
+
+.card-img4 p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+.card-text4 h2{
+    margin-top: 35px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+}
+
+.card-text4 p{
+    margin-top: 3px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+
+
+/* card five  */
+ 
+.color5{
+    background-color: white;
+    width: 430px;
+    height: 200px;
+    margin-left: 15px;
+    margin-top:  -15px;
+    border-radius: 15px;
+    
+    
+}
+
+.container-5{
+    display: flex;
+}
+
+
+.card-img5 img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: -330px;
+    background: transparent;
+    border: 10px solid white;
+}
+
+
+.card-img5 p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+.card-text5 h2{
+    margin-top: 35px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+}
+
+.card-text5 p{
+    margin-top: 3px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+ 
+
+
+
+/* card six  */
+ 
+.color6{
+    background-color: white;
+    width: 430px;
+    height: 200px;
+    margin-left: 15px;
+    margin-top:  -15px;
+    border-radius: 15px;
+    
+    
+}
+
+.container-6{
+    display: flex;
+}
+
+
+.card-img6 img{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-left: -330px;
+    background: transparent;
+    border: 10px solid white;
+}
+
+
+.card-img6 p{
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+
+.card-text6 h2{
+    margin-top: 35px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+    
+}
+
+.card-text6 p{
+    margin-top: 3px;
+    margin-left: -600px;
+    font-size: 15px;
+    font-family: sans-serif;
+}
+
+
+
+
+
+/* ------------------------end section three cards --------- --------------- */
+
+
+/* -------------------------start section four latest artical ------------------- */
+
+.container-display{
+    display: flex;
+}
+/* part one  */
+
+.latest-text p{
+    margin-top: 200px;
+    margin-right: 1100px;
+    font-size: 20px;
+}
+ 
+ 
+
+.latest-text h1{
+    margin-top: 15px;
+    margin-right: 930px;
+    font-size: 50px;
+    font-family: sans-serif;
+}
+
+.latest-image img{
+    margin-right: 670px;
+    margin-top: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+
+.latest-p p{
+    margin-top: -5px;
+    font-size: 20px;
+    opacity: 0.7;
+}
+
+
+.latest-p h2{
+    margin-top: -5px;
+    font-size: 20px;
+    color: black;
+    margin-right: 850px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+
+
+.image-display {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.image-8 img{
+    margin-top: 10px;
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: transparent;
+    margin-left: 80px;
+}
+
+
+.text-display p{
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: 17px;
+  
+
+     
+}
+
+
+
+
+/*------------------------- part two  latest artical--------------------------- */
+
+
+.family{
+    display: flex;
+}
+.image-family img{
+    width: 120px;
+    height: 120px;
+    margin-left: -1350px;
+    margin-top: 325px;
+    border-radius: 15px;
+}
+
+
+
+.h28 h2{
+    font-size: 20px;
+    margin-left: -620px;
+    width: 500px;
+    margin-top: 360px;
+}
+
+
+
+
+.h28 p{
+    font-size: 17px;
+    margin-left: -1000px;
+    padding-top: 10px;
+    opacity: 0.7;
+    
+}
+ 
+
+/* image two  */
+
+
+
+.image-family2 img{
+    width: 130px;
+    height: 120px;
+    margin-left: -1350px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+
+
+.h282 h2{
+    font-size: 20px;
+    margin-left: -620px;
+    width: 500px;
+    margin-top: -90px;
+}
+
+
+
+
+.h282 p{
+    font-size: 17px;
+    margin-left: -1000px;
+    padding-top: 10px;
+    opacity: 0.7;
+    
+}
+
+ 
+
+/* image two  */
+
+
+
+.image-family2 img{
+    width: 130px;
+    height: 120px;
+    margin-left: -1350px;
+    margin-top: 30px;
+    border-radius: 15px;
+}
+
+
+
+.h282 h2{
+    font-size: 18px;
+    margin-left: -630px;
+    width: 500px;
+    margin-top: -90px;
+}
+
+
+
+
+.h282 p{
+    font-size: 17px;
+    margin-left: -1000px;
+    padding-top: 10px;
+    opacity: 0.7;
+    
+}
+
+
+
+
+/*---------------------------  end part two  latest artical------------------------- */
+
+
+/* ----------------------------start footer ------------------------------------ */
+ 
+ .footers{
+    border-radius:15px;
+    margin-left: 15px;
+    margin-right: 15px;
+    background-color:#004047;
+    margin-bottom: 200px; 
+
+ }
+  .footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+
+ 
+  }
+ 
+
+
+
+.con-one h1{
+    padding-top: 80px;
+    font-family: sans-serif;
+    color: white;
+    padding-right: 200px;
+}
+
+
+
+
+.con-one p{
+    padding-top: 10px;
+    font-family: sans-serif;
+    color: white;
+    padding-left: 90px;
+}
+
+
+
+
+.con-one h4{
+    padding-top: 30px;
+    font-family: sans-serif;
+    color: white;
+    padding-right: 200px;
+    font-size: 18px;
+}
+
+ 
+
+
+.ico{
+    display: flex;
+    margin-left: 100px;
+
+    
+}
+
+
+.ico h3{
+    background-color: white;
+    margin-top: 12px;
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    font-family: sans-serif;
+}
+
+
+.i-one i{
+    background-color: white;
+   margin-left: 12px;
+   margin-top: 12px;
+   width: 20px;
+   height: 20px;
+   border-radius: 3px;
+   padding-top: 3px;
+   font-size: 18px;
+}
+
+
+
+.i-two i{
+    background-color: white;
+   margin-left: 12px;
+   margin-top: 12px;
+   width: 20px;
+   height: 20px;
+   border-radius: 3px;
+   font-size: 18px;
+}
+
+
+
+
+ /* con two  */
+
+.con-two h1{
+    color: white;
+    padding-top: 80px;
+    font-family: sans-serif;
+}
+
+
+.con-two p{
+    font-size: 15px;
+    color: #ddd;
+    padding-right: 80px;
+    line-height:30px;
+} 
+
+.con-two p:hover{
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+ /* con three  */
+
+ 
+
+.con-three h1{
+    color: white;
+    padding-top: 80px;
+    font-family: sans-serif;
+}
+
+
+.con-three p{
+    font-size: 15px;
+    color: #ddd;
+    line-height:30px;
+} 
+
+
+
+.con-three p:hover{
+    color: white;
+    cursor: pointer;
+}
+
+
+/* con four  */
+
+
+.con-four h1{
+    color: white;
+    padding-top: 80px;
+    margin-right: 120px;
+    font-family: sans-serif;
+}
+
+
+.con-four p{
+    font-size: 15px;
+    color: #ddd;
+    line-height:30px;
+    padding-right: 180px;
+} 
+
+
+
+.con-four p:hover{
+    color: white;
+    cursor: pointer;
+}
+
+/* ------------sub footer -------------- */
+
+
+.sub{
+    display: flex;-bottom: 700px;
+}
+
+.copy p{
+    font-size: 18px;
+    color: white; 
+    padding-left: 100px;
+    padding-top: 20px;
+    padding-top: 70px;
+}
+
+.te p{
+    margin-left: 700px;
+    padding-top: 50px;
+    color: white;
+    
+}
+
+.prive p{
+    padding-top: 50px;
+    color: white;
+    padding-left: 40px;
+    padding-bottom: 50px;
+}
+
+
+
+/* ---------------------------end footer ----------------------------- */

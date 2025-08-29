@@ -1,0 +1,999 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ac00ff;
+}
+
+/* ---------------------------start navigation bar and logo -------------------------------------- */
+
+.logo h1{
+    padding-left: 200px;
+    padding-top: 35px;
+    font-family: sans-serif;
+    color: white;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+     padding-top: 43px;
+     padding-right: 200px;
+      
+}
+
+
+nav ul li a{
+    font-family: sans-serif;
+    padding: 30px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    
+}
+
+ nav ul li a:hover{
+    color: rgb(220, 217, 217);
+    transform: scale(1.01, 1.01);
+ }
+
+i:hover{
+    color: rgb(220, 217, 217);
+    transform: scale(1.09, 1.09);
+    
+
+ } 
+ 
+
+ 
+
+ /* ---------------------------End navigation bar and logo -------------------------------------- */
+
+ 
+
+
+ /* -----------------------------------------Start Hero Section ----------------------------------------- */
+ 
+ .hero{
+  display: flex;
+  background-color: #ac00ff;
+ 
+ }
+ .hero img{
+    width: 300px;
+     margin-left: 400px;
+     margin-top: 25%;
+   
+ }
+
+
+ .right{
+   float : right;
+ }
+
+ .h2 h2{
+    font-family: Arial;
+    padding-top: 280px;
+    margin-left: 40px;
+   font-size: 40px;
+   color: white;
+      
+ }
+
+
+ .h2 p{
+    font-family: Arial;
+    padding-top: 10px;
+    margin-left: 40px;
+    font-size: 20px;
+    color: white;
+ }
+
+
+
+ .btn1 button{
+    font-size: 15px;
+    margin-left: 15%;
+    margin-top: 15px;
+    width: 115px;
+    height: 50px;
+    border-radius: 10px;
+    border-right: 1px  solid white;
+    border-left: 1px  solid white;
+    border-bottom: 1px  solid white;
+    border-top: 1px  solid white;
+
+ }
+
+
+ .btn1 button:hover{
+    background-color:rgb(213, 211, 211);
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+    border-bottom: 1px solid rgb(213, 211, 211) ;
+    border-radius: 1px solid rgb(213, 211, 211) ;
+    border-left: 1px solid rgb(213, 211, 211) ;
+    border-top: 1px solid rgb(213, 211, 211);
+    
+ 
+ }
+
+
+ /* -----------------------------------------End Hero Section ----------------------------------------- */
+
+
+
+
+
+
+
+ /*---------------------------- start product cards ------------------------------------ */
+
+
+ .h3 h3{
+    text-align: center;
+    padding-top: 6%;
+    padding-left: 2%;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium' ;
+    opacity: 0.6;
+ }
+
+ .h3 h3:hover{
+    opacity: 4;
+ }
+
+.product{
+    display: flex;
+    margin-right: 10%;
+    margin-left: 15%;
+    margin-bottom: 10%;
+    margin-top: 5%;
+}
+
+  /* -------------- start  Card pi -------------------- */
+ .p-i{
+    background-color: #f6f6f6;
+    width: 260px;
+    height: 350px;
+   margin-left: 2%;
+   border-radius: 15px;
+      
+   
+ }
+ .p-i img{
+    width: 200px;
+    height: 200px;
+    margin-left: 10%;
+    
+ }
+
+
+ .p-i h2{
+    margin-left: 70px;
+    font-family: cursive;
+    opacity: 0.6;
+ }
+ 
+ .p-i h4{
+    margin-left: 130px;
+    font-family: cursive;
+    font-size: 20px;
+    opacity: 0.6;
+ }
+
+ .p-i:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+ }
+
+
+
+ 
+ .btn2 button{
+    background-color: #ac00ff;
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    margin-left: 70px;
+    margin-top: 3%;
+    width: 165px;
+    height:40px;
+    border-radius: 10px;
+    border-right: 2px solid #ac00ff;
+    border-left: 2px solid #ac00ff;
+    border-bottom: 2px solid #ac00ff;
+    border-top: 2px solid #ac00ff;
+    margin-bottom: 20px;
+ }
+
+ .btn2 button i{
+    font-size: 20px;
+ }
+ .btn2 button:hover{
+    transition: 0.5s;
+     border-right: 2px solid #6d129b;
+    border-left: 2px solid #6d129b;
+    border-bottom: 2px solid #6d129b;
+    border-top: 2px solid #6d129b;
+    background-color: #6d129b;
+    transform: scale(1.03, 1.03);
+ }
+
+
+ /* ------------end card pi -------------------- */
+
+
+
+
+
+
+
+
+
+   /* -------------- start card pii-------------------- */
+ .pii{
+   background-color: #f6f6f6;
+    width: 260px;
+    height: 350px;
+   margin-left: 1%;
+   border-radius: 15px;
+ }
+
+
+ .pii img{
+    width: 200px;
+    height: 200px;
+    margin-left: 10%;
+    
+ }
+
+
+ .pii h2{
+    margin-left: 70px;
+    font-family: cursive;
+    opacity: 0.6;
+ }
+
+ .pii h4{
+    margin-left: 130px;
+    font-family: cursive;
+    font-size: 20px;
+    opacity: 0.6;
+ }
+
+
+ .pii:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+ }
+
+
+
+ .btn3 button{
+    background-color: #ac00ff;
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    margin-left: 70px;
+    margin-top: 3%;
+    width: 165px;
+    height:40px;
+    border-radius: 10px;
+    border-right: 2px solid #ac00ff;
+    border-left: 2px solid #ac00ff;
+    border-bottom: 2px solid #ac00ff;
+    border-top: 2px solid #ac00ff;
+    margin-bottom: 20px;
+ }
+
+
+ .btn3 button i{
+    font-size: 20px;
+ }
+ .btn3 button:hover{
+    transition: 0.5s;
+     border-right: 2px solid #6d129b;
+    border-left: 2px solid #6d129b;
+    border-bottom: 2px solid #6d129b;
+    border-top: 2px solid #6d129b;
+    background-color: #6d129b;
+    transform: scale(1.03, 1.03);
+
+ }
+  /* ------------end card pii -------------------- */
+  
+
+  
+   /* -------------- start card pii-------------------- */
+ .piii{
+    background-color:  #f6f6f6;
+    width: 260px;
+    height: 350px;
+   margin-left: 1%;
+   border-radius: 15px;
+ }
+
+
+ .piii img{
+    width: 200px;
+    height: 200px;
+    margin-left: 10%;
+    
+ }
+
+
+ .piii h2{
+    margin-left: 70px;
+    font-family: cursive;
+    opacity: 0.6;
+ }
+
+ .piii h4{
+    margin-left: 130px;
+    font-family: cursive;
+    font-size: 20px;
+    opacity: 0.6;
+ }
+
+
+ .piii:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+ }
+
+
+
+ .btn4 button{
+    background-color: #ac00ff;
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    margin-left: 70px;
+    margin-top: 3%;
+    width: 165px;
+    height:40px;
+    border-radius: 10px;
+    border-right: 2px solid #ac00ff;
+    border-left: 2px solid #ac00ff;
+    border-bottom: 2px solid #ac00ff;
+    border-top: 2px solid #ac00ff;
+    margin-bottom: 20px;
+ }
+
+
+ .btn4 button i{
+    font-size: 20px;
+ }
+ .btn4 button:hover{
+    transition: 0.5s;
+     border-right: 2px solid #6d129b;
+    border-left: 2px solid #6d129b;
+    border-bottom: 2px solid #6d129b;
+    border-top: 2px solid #6d129b;
+    background-color: #6d129b;
+    transform: scale(1.03, 1.03);
+
+ }
+  /* ------------end card pii -------------------- */
+
+ 
+
+  
+   /* -------------- start card pii-------------------- */
+ .piiii {
+    background-color:  #f6f6f6;
+    width: 260px;
+    height: 350px;
+   margin-left: 1%;
+   border-radius: 15px;
+ }
+
+
+ .piiii img{
+    width: 200px;
+    height: 200px;
+    margin-left: 10%;
+    
+ }
+
+
+ .piiii h2{
+    margin-left: 70px;
+    font-family: cursive;
+    opacity: 0.6;
+ }
+
+ .piiii h4{
+    margin-left: 130px;
+    font-family: cursive;
+    font-size: 20px;
+    opacity: 0.6;
+ }
+
+
+ .piiii:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+ }
+
+
+
+ .btn5 button{
+    background-color: #ac00ff;
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    margin-left: 70px;
+    margin-top: 3%;
+    width: 165px;
+    height:40px;
+    border-radius: 10px;
+    border-right: 2px solid #ac00ff;
+    border-left: 2px solid #ac00ff;
+    border-bottom: 2px solid #ac00ff;
+    border-top: 2px solid #ac00ff;
+    margin-bottom: 20px;
+ }
+
+
+ .btn5 button i{
+    font-size: 20px;
+ }
+ .btn5 button:hover{
+    transition: 0.5s;
+     border-right: 2px solid #6d129b;
+    border-left: 2px solid #6d129b;
+    border-bottom: 2px solid #6d129b;
+    border-top: 2px solid #6d129b;
+    background-color: #6d129b;
+    transform: scale(1.03, 1.03);
+
+ }
+  /* ------------end card pii -------------------- */
+
+
+
+ /*---------------------------- End product cards ------------------------------------ */
+ 
+
+
+/*----------------------------- start one   most ordered --------------------------------------------- */
+  
+   
+
+.iiiiii{
+    display: flex;
+    justify-content: space-between;
+      margin-right: 60%;
+   
+    
+  
+}
+
+   /* -------------- start card pii-------------------- */
+
+   /* ----------------------next container ---------------------------- */
+ 
+ .piiiii{
+    background-color:  #f6f6f6;
+    width: 480px;
+    height: 460px;
+   margin-left: 45%;
+   border-radius: 15px;
+   
+
+ }
+
+
+ .piiiii img{
+    width: 380px;
+    height: 320px;
+    margin-left: 10%;
+    transform: scale(1.03, 1.03);
+    
+ }
+ 
+ 
+
+ .piiiii h2{
+    margin-left: 180px;
+    font-family: cursive;
+    opacity: 0.6;
+    font-size: 20px;
+ }
+
+ .piiiii h4{
+    margin-left: 235px;
+    font-family: cursive;
+    font-size: 20px;
+    opacity: 0.6;
+ }
+
+
+ .piiiii:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+ }
+
+ .btn6 button{
+    background-color: #ac00ff;
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    margin-top: 3%;
+    width: 440px;
+    height:40px;
+    margin-right: 13px;
+    margin-left: 13px;
+    border-radius: 10px;
+    border-right: 2px solid #ac00ff;
+    border-left: 2px solid #ac00ff;
+    border-bottom: 2px solid #ac00ff;
+    border-top: 2px solid #ac00ff;
+    margin-bottom: 20px;
+ }
+
+
+ .btn6 button i{
+    font-size: 20px;
+ }
+ .btn6 button:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+     border-right: 2px solid #6d129b;
+    border-left: 2px solid #6d129b;
+    border-bottom: 2px solid #6d129b;
+    border-top: 2px solid #6d129b;
+    background-color: #6d129b;
+    
+
+ }
+
+ /*----------------------------- edn one   most ordered --------------------------------------------- */
+ 
+
+/*----------------------------- start two   most ordered --------------------------------------------- */
+
+
+/* ----------------------next container ---------------------------- */
+.last{
+    background-color:  #f6f6f6;
+    width: 480px;
+    height: 460px;
+   margin-left: 10px;
+   border-radius: 15px;
+   margin-bottom: 12%;
+ }
+
+
+ .last img{
+    width: 380px;
+    height: 320px;
+    margin-left: 10%;
+    transform: scale(1.03, 1.03);
+    
+ }
+ 
+ 
+
+ .last h2{
+    margin-left: 180px;
+    font-family: cursive;
+    opacity: 0.6;
+    font-size: 20px;
+ }
+
+ .last h4{
+    margin-left: 235px;
+    font-family: cursive;
+    font-size: 20px;
+    opacity: 0.6;
+ }
+
+
+ .last:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+ }
+
+ .btn6 button{
+    background-color: #ac00ff;
+    color: white;
+    font-size: 15px;
+    font-family: cursive;
+    margin-top: 3%;
+    width: 440px;
+    height:40px;
+    margin-right: 13px;
+    margin-left: 13px;
+    border-radius: 10px;
+    border-right: 2px solid #ac00ff;
+    border-left: 2px solid #ac00ff;
+    border-bottom: 2px solid #ac00ff;
+    border-top: 2px solid #ac00ff;
+    margin-bottom: 20px;
+ }
+
+
+ .btn6 button i{
+    font-size: 20px;
+ }
+ .btn6 button:hover{
+    transform: scale(1.03, 1.03);
+    transition: 0.5s;
+     border-right: 2px solid #6d129b;
+    border-left: 2px solid #6d129b;
+    border-bottom: 2px solid #6d129b;
+    border-top: 2px solid #6d129b;
+    background-color: #6d129b;
+    
+
+ }
+
+
+
+
+  /*----------------------------- end one   most ordered --------------------------------------------- */
+
+ 
+
+
+
+  /* ----------------------------------------------start search ------------------------------------------ */
+
+ 
+.search{
+   width: 60%;
+   margin: 10px auto;
+   padding: 20px;
+    border-radius: 15px;
+   background-color:  #f6f6f6;
+}
+
+
+.search form {
+   display: flex;
+   justify-content: space-evenly;
+   
+   overflow: hidden;
+ 
+}
+
+
+.search .btn, .search input{
+   border-radius: 0;
+   margin: 0;
+ 
+}
+
+.search .btn {
+ background-color: #ac00ff;
+ color: white;
+ padding: 25px;
+ border: none;
+ font-size: 15px;
+ border-radius: 3px;
+}
+
+.search .btn:hover{
+   background-color: #6d129b;
+   transform: scale(1.03, 1.03);
+   
+   
+}
+
+
+
+input, textarea{
+   width: 100%;
+   border-radius: 10px;
+   outline: none;
+   padding: 20px;
+   float: left;
+   border: none;
+}
+
+/* ----------------------------------------------end search ------------------------------------------ */
+ 
+  
+
+
+/*--------------------------- start about pags ------------------------------------- */
+  .about h3{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 20px;
+    font-family: sans-serif;
+    opacity: 0.6;
+  }
+
+
+
+  .about p{
+    text-align: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding-bottom: 5%;
+    opacity: 0.6;
+   }
+ 
+
+
+
+  /*------------------------------ End About Pages  -------------------------------------- */
+
+
+
+
+  /* --------------------------------start icons ----------------------------------------------------- */
+.icons{
+   display: flex;
+   justify-content: space-between;
+   
+}
+
+/*------------------ icon one -------------------- */
+  .icon1{
+   background-color:  #f6f6f6;
+   width: 250px;
+   height: 220px;
+   margin-top: 3%;
+   margin-left: 25%;
+   margin-bottom: 5%;
+   border-radius: 10px;
+  }
+
+  
+
+  .icon1 i{
+   margin-left: 45%;
+   margin-top: 50px;
+   font-size: 40px;
+ 
+ 
+  }
+
+
+  .icon1 h3{
+   text-align: center;
+   padding-top: 8%;
+   font-size: 20px;
+   font-family: cursive;
+   
+  }
+
+
+  .icon1 h4{
+   text-align: center;
+   font-size: 17px;
+   font-family: cursive;
+   
+  }
+
+  /* ---------------------end icon 1 ---------------------- */
+
+
+
+
+
+
+
+/* ------------------start icon 2 ------------------------- */
+
+ 
+
+/*------------------ icon one -------------------- */
+/* ---wax garad --- */
+  .icon2{
+   background-color: #f6f6f6;
+   width: 250px;
+   height: 220px;
+   margin-top: 3%;
+   margin-right:  10px;
+   margin-bottom: 5%;
+   border-radius: 10px;
+  }
+
+  
+
+  .icon2 i{
+   margin-left: 45%;
+   margin-top: 50px;
+   font-size: 40px;
+    
+ 
+  }
+
+
+  .icon2 h3{
+   text-align: center;
+   padding-top: 8%;
+   font-size: 20px;
+   font-family: cursive;
+    
+  }
+
+
+  .icon2 h4{
+   text-align: center;
+   font-size: 17px;
+   font-family: cursive;
+   opacity: 0.7;
+  }
+
+
+  /*---------------- icon 2 end --------------------------- */
+
+
+  /*------------------ icon  three -------------------- */
+
+
+ 
+
+  .icon3{
+   background-color:  #f6f6f6;
+   width: 250px;
+   height: 220px;
+   margin-top: 3%;
+   margin-right:  240px;
+   margin-bottom: 5%;
+   border-radius: 10px;
+  }
+
+  
+
+  .icon3 i{
+   margin-left: 45%;
+   margin-top: 50px;
+   font-size: 40px;
+    
+ 
+  }
+
+
+  .icon3 h3{
+   text-align: center;
+   padding-top: 8%;
+   font-size: 20px;
+   font-family: cursive;
+    
+  }
+
+
+  .icon3 h4{
+   text-align: center;
+   font-size: 17px;
+   font-family: cursive;
+   opacity: 0.7;
+  }
+
+
+
+  /* -------------------------------------end icons ---------------------------------- */
+
+
+
+  /*----------------------------------------------------- start contact ------------------------------------ */
+
+
+.contact{
+   width: 60%;
+   margin: 50px auto;
+   padding: 20px;
+    border-radius: 10px;
+    background-color: #f6f6f6;
+    overflow: hidden;
+}
+input, textarea{
+   width: 100%;
+   border-radius: 10px;
+   outline: none;
+   padding: 20px;
+   border-radius: 12px;
+   margin: 6px auto;
+   float: left;
+   border: none;
+}
+
+.contact form button{
+   width: auto;
+   padding: 10px 25px;
+   cursor: pointer; 
+   background-color: #ac00ff;
+   border: none;
+   border-radius: 10px;
+   color: white;
+   margin-top: 10px; 
+}
+
+.contact form button:hover{
+   background-color: #6d129b;
+}
+
+.contact h3{
+   padding: 12px;
+   text-align: center;
+   font-family: sans-serif;
+   font-size: 25px;
+}
+ 
+
+
+
+
+  /* ---------------------------start footer ------------------------------------------------ */
+
+ .footer{
+   display: flex;
+   justify-content: space-between;
+   background-color:  #f6f6f6;
+ 
+   padding-bottom: 80px;
+  }
+
+
+  .sub h2{
+   padding-left: 350px;
+   padding-top: 70px;
+   font-size: 35px;
+   font-family: sans-serif;
+   opacity: 0.7;
+
+  }
+
+  .sub  ul{
+    margin-left: 400px;
+    
+  }
+
+
+  .sub ul i{
+   padding: 5px;
+   font-size: 20px;
+   color: black;
+   opacity: 0.7;
+   padding-top: 7%;
+  }
+
+
+  
+  .address h2{
+   padding-right: 330px;
+   padding-top: 70px;
+   font-size: 35px;
+   font-family: sans-serif;
+   opacity: 0.7;
+  }
+
+
+
+  .address p{
+   font-size: 18px;
+   font-family: sans-serif;
+   opacity: 0.7;
+  }  
+
+
+ 
+  .copy p{
+   background-color:  #f6f6f6;
+   text-align: center;
+   font-size: 20px;
+   font-family: sans-serif;
+   padding-bottom: 15px;
+   opacity: 0.7;
+   
+  }   
+
+
+
+
+
+  
+    /* ---------------------------start footer ------------------------------------------------ */

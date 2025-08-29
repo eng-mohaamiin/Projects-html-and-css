@@ -1,0 +1,462 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+ 
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #002;
+    padding: 30px;
+}
+
+/*------------------------------ start navigation bar and logo ------------------------------------- */
+.logo h1{
+    font-size: 50px;
+    font-family: sans-serif;
+    padding-left: 30px;
+    padding-top: 40px;
+    color: #fe6244;
+    
+}
+
+
+nav ul{
+    list-style: none;
+    display: flex;
+    padding-top: 55px;
+    padding-left: 480px;
+
+}
+
+
+nav ul li a{
+    text-decoration: none;
+    padding: 30px;
+    font-size: 20px;
+    font-family: sans-serif;
+   color: white;
+    
+}
+
+nav ul li a:hover{
+    color: #fe6244;
+   
+ 
+ 
+ 
+}
+
+.icon00 li a i{
+    color: white;
+    padding-top: 35px;
+    font-size: 30px;
+    padding-right: 3%;
+}
+.icon00 li a i:hover{
+    color: #fe6244;
+}
+
+/*------------------------------ End navigation bar and logo ------------------------------------- */
+
+
+
+
+
+
+
+
+
+/*--------------------------------- start cards ------------------------------------------ */
+
+
+
+
+/* ----------------- Start shoping one --------------------------- */
+.cards{
+    display: flex;
+    justify-content: space-between;
+  
+}
+
+ 
+
+.shoping li{
+    list-style: none;
+    
+    
+}
+.shoping li a {
+    padding-left: 90%;
+    font-size: 25px;
+  
+    
+
+}
+
+
+/* ----------------next container -------------- */
+.shoping{
+    background-color: rgb(252, 242, 228);
+    width: 400px;
+    height: 485px;
+    margin-bottom: 5%;
+    margin-left: 160px;
+    margin-top: 10%;
+    border-radius: 15px;
+}
+
+.shoping li a i{
+ margin-top: 3%;
+ margin-right: 3%;
+ color: #fe6244;
+ 
+}
+
+ 
+ 
+
+.shoping img{
+    padding-left: 10%;
+    width: 320px;
+    height: 270px;
+    margin-top: 5%;
+
+}
+
+.shoping h3{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7%;
+    font-family: cursive;
+}
+
+
+ 
+
+
+.shoping h4{
+    text-align: center;
+    padding-top: 2%;
+    font-size: 20px;
+    font-family: cursive;
+
+}
+ 
+
+.shoping p{
+    text-align: center;
+    font-size: 15px;
+    padding-top: 3%;
+    font-family: cursive;
+    color: #fe6244;
+}
+
+
+.shoping:hover{
+    background-color:teal;
+    transition: 3s;
+}
+
+/* -----------------End shoping one --------------------------- */
+ 
+/* -----------------------start shoping two ------------------------ */
+
+.shoping2 li{
+    list-style: none;
+}
+.shoping2 li a {
+    padding-left: 90%;
+    font-size: 30px;
+ 
+  
+    
+ 
+
+}
+/* ----------------next container -------------- */
+.shoping2{
+    background-color: rgb(252, 242, 228);
+    width: 400px;
+    height: 485px;
+    margin-bottom: 5%;
+    margin-left: 20px;
+    margin-top: 10%;
+    border-radius: 15px;
+}
+
+.shoping2 li a i{
+    color: #fe6244;
+ margin-top: 3%;
+}
+
+.shoping2 img{
+    padding-left: 10%;
+    width: 320px;
+    height: 270px;
+    margin-top: 5%;
+
+}
+
+.shoping2 h3{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7%;
+    font-family: cursive;
+}
+
+
+.shoping2 h4{
+    text-align: center;
+    padding-top: 2%;
+    font-size: 20px;
+    font-family: cursive;
+
+}
+
+
+.shoping2 p{
+    text-align: center;
+    font-size: 15px;
+    padding-top: 3%;
+    font-family: cursive;
+    color: #fe6244;
+}
+
+.shoping2:hover{
+    background-color:teal;
+    transition: 3s;
+}
+
+/* -----------end shoping two ---------------------- */
+ 
+
+/*----------------- start shoping three -------------------- */
+
+
+
+.shoping3 li{
+    list-style: none;
+}
+.shoping3 li a {
+    padding-left: 90%;
+    font-size: 30px;
+ 
+  
+    
+ 
+
+}
+/* ----------------next container -------------- */
+.shoping3{
+    background-color: rgb(252, 242, 228);
+    width: 400px;
+    height: 485px;
+    margin-bottom: 5%;
+    margin-right: 60px;
+    margin-top: 10%;
+    border-radius: 15px;
+}
+
+.shoping3 li a i{
+    color: #fe6244;
+ margin-top: 3%;
+}
+
+.shoping3 img{
+    padding-left: 10%;
+    width: 320px;
+    height: 270px;
+    margin-top: 5%;
+
+}
+
+.shoping3 h3{
+    text-align: center;
+    font-size: 30px;
+    padding-top: 7%;
+    font-family: cursive;
+}
+
+
+.shoping3 h4{
+    text-align: center;
+    padding-top: 2%;
+    font-size: 20px;
+    font-family: cursive;
+
+}
+
+
+.shoping3 p{
+    text-align: center;
+    font-size: 15px;
+    padding-top: 3%;
+    font-family: cursive;
+    color: #fe6244;
+}
+.shoping3:hover{
+    background-color:teal;
+    transition: 3s;
+}
+
+/* -------------------------end cards ------------------------------------ */
+ 
+
+
+
+
+
+
+/* -----------------------------------------------start footer ------------------------------------------------ */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15%;
+    background-color: #002;
+    padding-bottom: 100px;
+ 
+}
+
+/* ---start menu ---- */
+ 
+.menu h3{
+    padding-left: 100px;
+    font-family: sans-serif;
+    font-size: 35px;
+    color: white;
+    padding-top: 25%;
+  
+}
+
+
+.menu li{
+    list-style: none;
+    padding: 10px;
+   
+    padding-top: 20px;
+    
+}
+.menu li a{
+    
+    text-decoration: none;
+    padding-left: 130px;
+    font-size: 18px;
+    font-family: sans-serif;
+     color:  #9897a9;
+  
+ 
+    
+}
+ li a:hover{
+    color: white;
+    
+ }
+
+ /* ----------------end menu  --------------*/
+
+
+
+ /* -----------------start our ----------- */
+ 
+ .our h3{
+    color: white;
+   padding-top: 28%;
+   font-size: 35px;
+   font-family: sans-serif;
+   padding-right: 40px;
+ }
+
+
+ .our li{
+    list-style: none;
+    padding: 10px;
+ 
+}
+
+ .our li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #9897a9;
+    font-family: sans-serif;
+    
+ }
+
+  .our a:hover{
+    color: white;
+    
+ }  
+ /* -----------------End our ----------- */
+ 
+
+
+ /* ---------------start information ----------------- */
+
+
+
+.information h3{
+    color: white;
+    padding-top: 20%;
+    font-family: sans-serif;
+    padding-right: 160px;
+    font-size: 35px;
+ }
+ 
+
+.information li{
+    padding: 10px;
+}
+ .information li a{
+    text-decoration: none;
+    color: #9897a9;
+    font-size: 20px;
+    font-family: sans-serif;
+
+ }
+   
+ .information a:hover{
+    color: white;
+    
+ }  
+
+
+
+  /* ---------------End information ----------------- */
+
+
+
+
+
+
+ /* ------------------start contact ---------------------- */
+  .contact h3{
+    color: white;
+    padding-top: 24%;
+    font-size: 35px;
+     padding-right: 120px;
+    font-family: sans-serif;
+  }
+  .contact a{
+    margin-left: 7%;
+  }
+  .contact a i{
+   margin-top: 20px;
+    padding: 15px;
+    background-color: #fe6244;
+    color: white;
+    border-radius: 30px;
+    font-size: 20px;
+  
+  }
+
+
+  .contact a i:hover{
+    background-color: white;
+    color: black;
+    transition: 1s;
+  }
+
+
+  /*---------------------------------------------- end footer ------------------------------------------ */

@@ -1,0 +1,315 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    font-family: sans-serif;
+    
+}
+
+.header{
+   background-color: teal;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+
+}
+ /* Start Logo  */
+.logo h2{
+    font-size:50px;
+    padding-top: 20px;
+    padding-left: 30px;
+    color: white;
+}
+/* END Logo  */
+
+
+ /* -------------Start Navigation bar----------------------------- */
+nav ul{
+    list-style: none;
+    display: flex;
+    padding-top: 40px;
+}
+
+
+nav ul li a{
+    padding: 30px;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+ 
+
+
+
+nav ul li a:hover{
+  color: magenta;
+  transition: all 1s;
+}
+
+
+/*------------------------------ End Navigation Bar ------------------------------  */
+
+
+
+
+/*  ----------------------------Start Button Navigation bar ---------------------*/
+.btn button{
+    margin-top: 20px;
+    margin-right: 50px;
+   
+    font-size: 20px;
+    width: 120px;
+    height:60px;
+    color: white;
+    background-color: rgb(152, 61, 175) ;
+    border-bottom: rgb(222, 220, 220);
+    border-right: rgb(222, 220, 220);
+    border-left: rgb(222, 220, 220);
+    border-top: rgb(222, 220, 220);
+    border-radius: 15px;
+
+}
+.btn button:hover{
+    background-color: magenta;
+    cursor: pointer;
+    
+}
+
+ 
+/*---------------------------------- End Button Navigation bar --------------------------*/
+ 
+
+
+/* ------------------------------------------------start feedback --------------------------------------------- */
+
+
+
+body{
+    
+    background-image: url(geed.jpg);
+    background-size: cover;
+    font-family: sans-serif;
+    text-align: center;
+    
+
+}
+ 
+.of{
+    margin-top: 1000px;
+}
+
+.loginbox{
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 360px;
+    height: 450px;
+    padding: 70px 40px;
+    box-sizing: border-box;
+    border-radius: 30px;
+    padding-bottom: 28%;
+    
+    background:  rgb(0, 0, 0,0.5);
+    
+
+   
+    
+}
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    top: calc(-100px/2);
+    left: calc(50% - 50px);
+}
+.loginbox input{
+    width: 100%;
+    margin-bottom: 20px;
+
+}
+.loginbox input[type=text],
+.loginbox input[type=email]{
+    border: none;
+    border-bottom: 1px solid white;
+    background: transparent;
+    height: 60px;
+    color: white;
+    font-size: 17px;
+    outline: none;
+    
+}
+::placeholder{
+    color: rgb(255, 255, 255,0.5);
+}
+.loginbox input[type=submit]{
+    border: none;
+    outline: none;
+    height: 45px;
+    color: white;
+    font-size: 18px;
+    background: #ff8c00;
+    cursor: pointer;
+    border-radius: 22px;
+    margin: 12px 0 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.loginbox input[type=submit]:hover{
+    background-color: magenta;
+    
+}
+.loginbox h1{
+    margin: 0;
+    padding: 0 0 26px;
+    color: white;
+}
+
+.loginbox a{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* -----------------------------------------------------end feeddback ------------------------------------------------------- */
+
+
+
+
+  /* -------------------------------------Start Footer ----------------------------------*/
+
+  .container{
+    background-color: #343434;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 100px;
+    margin-top: 200px;
+ }
+
+/*-------------------- Start Contact---------------- ------ */
+ .contact h2{
+    margin-left: 120px;
+    margin-top: 80px;
+    font-size: 50px;
+    color: white; 
+ }
+ .contact ol li a{
+    text-decoration: none;
+    
+ }
+
+ .contact ol li a{
+    padding-left: 100px;
+    padding-top: 20px;
+    font-size: 20px;
+    color: white; 
+    line-height: 40px; 
+}
+
+
+.contact ol li a:hover{
+    color: #f18930;
+}
+
+/* ---------------------------End Contact---------- ------ */
+
+
+
+
+/* --------------------- start quick --------------*/
+
+.quick h2{
+     margin-top: 80px;
+     font-size: 50px;
+     margin-right: 50px;
+     color: white; 
+ }
+
+ .quick ol li {
+    list-style: none;
+    margin-left: 80px;
+  }
+  
+
+  .quick ol li:hover{
+    color: #f18930;
+  }
+
+
+ .quick ol li a{
+    text-decoration: none;
+    line-height: 40px;
+    color: white; 
+    font-size: 20px;
+    
+ }
+
+ .quick ol li a:hover{
+    color: #f18930;
+}
+
+
+ /* ------------------- End quick -----------------------*/
+
+
+ 
+
+
+
+
+
+/* ------------------------Start follow ----------------------*/
+ .follow h2{
+    margin-top: 80px;
+    font-size: 50px;
+    margin-right: 160px;
+    color: white; 
+
+ }
+
+ .follow a{
+    
+    padding: 10px;
+    font-size: 20px;
+    text-decoration: none;
+    margin-right: 10px;
+    color: white; 
+    
+ }
+ .follow a i{
+    padding-top: 40px;
+    font-size: 30px;
+ }
+ .follow a:hover{
+    color: #f18930;
+ }
+
+/*--------------------------- End follow -------------------------*/
+
+
+
+
+/*-------------------- start sub footer--------------------- */
+ .sub p{
+    text-align: center;
+    background-color: #f18930;
+    font-size: 30px;
+    padding-top: 3%;
+    padding-bottom: 2%;
+ 
+}
+
+/*-------------------------- End sub footer-------------------- */
+
+
+/*------------------------------------------------------- End footer----------------------------------------------- */            

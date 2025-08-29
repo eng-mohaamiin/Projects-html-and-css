@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+nav{
+    background-color: green;
+    height: 80px;
+    width: 100%;
+}
+label.logo{
+    color: white;
+    font-size: 36px;
+    line-height: 80px;
+    padding: 6px 100px;
+    font-weight: bold;   
+}
+span{
+    color: tomato;
+}
+nav ul{
+    float: right;
+    margin-right: 23px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 83px;
+    margin: 0 5px;
+    
+}
+nav ul li a{
+    color: white;
+    margin-left: 20px;
+    font-size: 20px;
+padding: 7px 12px;
+    text-transform: uppercase;
+}
+a.active,a:hover{
+    color: yellow;
+    transition: 4s;
+}
+.hero h2{
+    justify-content: center;
+
+    font-size: 75px;
+    margin-top: 10px;
+    color: blue;
+}
+.hero p{
+    text-align: center;
+    font-size: 50px;
+    margin: 0px;
+    color: palevioletred;
+}
+.hero {
+    padding: 200px;
+    background-image: url(receiption.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+ .cards{
+    width: 22%;
+    background-color: gray;
+ }
+ .img img{
+    width: 100%;
+ }
+ .title{
+    text-align: center;
+ }
+ .des{
+    text-align: center;
+ }
+ .button{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: white;
+    
+ }
+
